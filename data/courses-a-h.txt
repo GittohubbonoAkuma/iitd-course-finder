@@ -1,0 +1,658 @@
+#AML
+1000|Engineering Mechanics|310||2
+1050|Engineering Thermodynamics|310||2|MEL1140 ESL1140 CHL2002
+2010|Solid Mechanics|310|AML1000|2|AML5020 MEL2001 CVL1501
+2020|Fluid Mechanics|310|AML1000|2|CHL2003 MEL2012 ESL1020
+2050|Applied Mathematics for Engineers||MTL1001&MTL1002|3|AML7000
+2060|Experimental Methods|302||2|AML7050 MEL7404 BBL7072
+2070|Biomechanics||AML2010&AML2020|2|BML7700
+2080|Heat Transfer||AML1050&AML2020|2
+7000|Engineering Mathematics and Numerical Methods|302||3
+7010|Computer Aided Engineering Design|302||1
+7020|Optimization Methods|||2
+7030|Theory of Linear and Nonlinear Elastic Solids||AML2010|3|AML3010 MEL7201
+7040|Advanced Fluid Mechanics|||3
+7050|Experimental Methods for Solids & Fluids|202||2
+7060|Advanced Dynamics|||3
+7070|Finite Element Method|302||2
+7080|Computational Fluid Dynamics|302||2
+7090|Systems Engineering and Design|104|AML7010|0
+7200|Multiscale Modelling and Computation||AML7030|2
+7210|Theory of Plates and Shells|||3
+7220|Stability of Structures|||2
+7230|Smart Materials and Structures||AML2010|2
+7250|Mechanics of Composite Materials|302|AML7030|2
+7260|Fracture Mechanics||AML3010/AML5020/AML7030|2
+7270|Fatigue Failure and Design||AML2010/MEL2001/CVL1501|1
+7280|Nonlinear Dynamics||(AML1000&AML2050&AML3000&AML3080)/AML7000|3
+7400|Environmental Fluid Dynamics||AML2020/MEL2012/CHL2003|2
+7410|Physics of Turbulent Flows||AML2020|2
+7420|Turbulence and its Modeling||AML7040/AML5030/AML2020|2
+7430|Compressible Fluid Flow and Gas Dynamics||AML2020|2
+7440|Hydrodynamic Stability||AML7040 MEL7402 AML3020|2
+7450|Design of Turbomachinery||AML7040&AML7000&AML2020&AML2050|2
+7600|Continuum Mechanics||AML2010&AML2020|3
+7610|Fluid Structure Interaction||AML2010&AML2020|2
+7620|Advanced Biomechanics|302|AML2070|2
+7630|Soft Robotics|302|AML2010&AML2020|1
+7650|Special Topics in Engineering Mechanics|||0
+7660|Meshless and Particle-based Methods|302|(AML2020/AML2010)&(AML3000/AML7000)|2
+7800|Deep Learning for Mechanics|302|AML3030|2
+7810|Probabilistic Machine Learning for Mechanics|302|AML3030&AML2050/MTL2008/MTL2006|3
+7820|Uncertainty Quantification and Propagation||AML2050/MTL2008/MTL2006|3
+7830|Digital Twins|302|(AML7000/AIL7001/AML2050)&COL1101|2
+7840|Parallel and High Performance Computing for Mechanics|302|(AML2020/AML2010)&COL1000&(AML7000/AML3000)|1
+7870|Topology and Shape Optimization||(AML3060/AML3070)&AML7020|3
+7890|Control Theory||AML2050&AML3080|3
+7900|Reliability Analysis and Reliability-Based Design Optimization||AML2050/MTL2008/MTL2006|3
+7910|Scientific Machine Learning|302|(AML7000&AML7030&AML7040)/(AML2010&AML2020&AML3030)|3
+8200|Plasticity||AML7030|2
+8220|Advanced Finite Element Method||AML3060/AML7070|2
+8410|Spectral Methods for Fluid Flow Computations|302|AML2050/AML7000|3
+#AMP
+2090|Experiments in Solid and Fluid Mechanics|004|AML2010&AML2020|1
+7100|Research Communication and Professional Ethics in Mechanics|002||0
+#COD
+4901|Capstone Project|006||0
+#COL
+1000|Introduction to Programming|302||0
+1002|Discrete Mathematical Structures|310||3
+1101|Programming with Data Structures|302||1
+2010|Data Science|302|COL1000|2|AIL2001
+2015|Digital Logic and System Design|302||1|ELL1401
+2016|Computer Architecture|302|COL2015 & ELL1401|1
+2026|Foundations of Programming Languages|302|COL1000|1
+2031|Operating Systems|302|COL1101|1
+2051|Algorithm Design and Analysis|310|COL1101|3
+2090|Design Practices|106|COL1101|0
+3100|Advanced Techniques for Algorithm Design|310|COL1002/MTL1080 & COL2051/MTL2042|3
+3152|Theory of Computation|310|COL1002/MTL1080|3
+3159|Introduction to Cryptography||COL1101 & (COL1002/MTL1080)|3
+3160|Quantum Computing||MTL1002 & (COL1002/MTL1080)|3
+3333|Introduction to Artificial Intelligence|302|COL1101|2
+3362|Introduction to Data Management|302|COL1101 & COL2010|1
+3565|Network and System Security|302|COL2034 & COL2031|1
+3655|Foundations of Visual Computing|302|COL1101|2
+3680|Introduction to Computer Vision|302|COL1101|2
+3711|Computational Social Choice||COL1002/MTL1080 & COL2051/MTL2042|3
+3761|Introduction to Information and Communication Technologies for Development and Sustainability|302||0
+7001|Systems Concepts|200||0
+7004|Mathematical Foundations of Computing|310||3
+7126|Numerical Algorithms|302|COL1101|3
+7127|Rapid Mixing in Markov Chains||MTL2006/MTL2008|3
+7151|Algorithmic Graph Theory||COL2051/MTL2042|3
+7153|Complexity Theory||COL1002/MTL1080|3
+7154|Approximation Algorithms||MTL2042/COL2051|3
+7155|Algorithmic Game Theory||COL2051/MTL2042|3
+7159|Introduction to Cryptography||COL1101&(COL1002/MTL1080)/COL7004|3
+7160|Quantum Computing||MTL1002&(COL1002/MTL1080)/MTL6011/COL7004|3
+7188|Concentration Inequalities and Their Applications in Computer Science|||3
+7203|Logic for Computer Science|302||2
+7250|Foundations of Automatic Verification|302|COL2026/COL3201/COL3203|2
+7333|Introduction to Artificial Intelligence|302|COL1101|2
+7341|Fundamentals of Machine Learning|302||2
+7361|Data Mining|302|COL1101|2
+7362|Introduction to Data Management|302|COL1101&COL2010|1
+7364|Information Retrieval and Web Search|302|COL1101&MTL1106|2
+7372|Natural Language Processing|302|COL7341/COL3341/COL7375/COL3333/COL7333/AIL7025/AIL7021/AIL7024|1
+7375|Deep Learning|302|COL3341/COL7341/COL3333/COL7333|2
+7378|Principles of Autonomous Systems|302|COL3333/COL7333/COL7341/AIL7025/COL7375/AIL7021/AIL7022/ELL7286/AML7800/AML7810|2
+7386|Advanced Functional Brain Imaging|302||2
+7418|Architecture of High Performance Computers|302|COL2016|1
+7524|Advanced Networks|302|COL2034|1
+7540|Software Engineering|302|COL1101|0
+7560|Machine Learning for Networked Systems|302|COL2034&(AIL2001/AIL7024/COL3341/COL7341/COL2010)|2
+7655|Foundations of Visual Computing|302|COL1101|2
+7680|Introduction to Computer Vision|302||2
+7681|Computer Graphics|303|COL3655|2
+7683|Digital Image Analysis|303|COL3655|2
+7711|Computational Social Choice||(COL1002/MTL1080)&(COL2051/MTL2042)|3
+7761|Introduction to Information and Communication Technologies for Development|302||0
+7880|Introduction to Parallel and Distributed Computing|302||1
+8085|Special Topics in Hardware Systems I|||0
+8086|Special Topics in Hardware Systems II|||0
+8150|Special Topics in Theoretical Computer Science I|||0
+8151|Special Topics in Theoretical Computer Science II|||0
+8160|Special Topics in Algorithms I|||0
+8161|Special Topics in Algorithms II|||0
+8170|Special Topics in Cryptography I|||0
+8171|Special Topics in Cryptography II|||0
+8180|Special Topics in Probability and Computing|||0
+8181|Special Topics in Complexity Theory||COL1002/COL3152|0
+8182|Special Topics in Quantum Computing|||0
+8183|Special Topics in Online Computation|||0
+8184|Special Topics in Economics and Computation|||0
+8185|Special Topics in Computational Social Choice|||0
+8271|Special Topics in Formal Methods||COL2026/COL3201/COL3203/COL7203|0
+8272|Special Topics in Programming Languages and Compilers||COL2026/COL3201/COL3203/COL7203/COL7201|0
+8381|Special Topics in Artificial Intelligence||COL3333/COL7341/COL7333|0
+8383|Special Topics in Natural Language Processing||COL7372|0
+8385|Special Topics in Machine Learning I||COL3341/COL7341/COL3333/COL7333|0
+8386|Special Topics in Machine Learning II||COL3341/COL7341/COL3333/COL7333|0
+8387|Special Topics in Machine Learning III||COL3341/COL7341/COL3333/COL7333|0
+8395|Special Topics in Data Management I||COL3362|0
+8396|Special Topics in Data Management II||COL3362|0
+8412|System Level Design and Modelling|||1
+8422|Quantum Computing: Systems and Architecture|302|COL7160|2
+8585|Special Topics in Computer Networks I||COL2034|0
+8586|Special Topics in Computer Networks II||COL2034|0
+8590|Special Topics in Operating Systems I||COL2031|0
+8591|Special Topics in Operating Systems II||COL2031|0
+8592|Special Topics in Operating Systems III||COL2031|0
+8595|Special Topics in Software Systems I||COL2031|0
+8596|Special Topics in Software Systems II||COL2031|0
+8597|Special Topics in Software Systems III||COL2031|0
+8628|Advanced Computer Vision|302|COL7680|2
+#COV
+8150|Special Module in Theoretical Computer Science|100||0
+8160|Special Module in Algorithms|100||0
+8170|Special Module in Cryptography|100||0
+8280|Special Module in Verification|100||0
+8289|Special Module in Concurrency|100|COL2026|0
+8378|Special Module in Machine Learning I|100||0
+8388|Special Module on Data Management Systems|100||0
+8585|Special Module in Computer Networks I|100|COL2034|0
+8586|Special Module in Computer Networks II|100|COL2034|0
+#BBL
+1201|Mass and Energy Balances in Biochemical Engineering|310||2
+2102|Microbiology|302||0
+2103|Fluid Mechanics for Biochemical Engineers|302||3
+2204|Heat and Mass Transfer|310||2|CHL1001
+2205|Biochemical Thermodynamics|||2|CHL7007 CML5021 CHL7101 MEL7401
+2207|Molecular Biology and Genetics|303|BBL2102|0
+2208|Biochemistry|302||1|CML3064
+7031|Bioseparation Engineering|303||2
+7035|Genomics and Proteomics|202|BBL7773&BBL7071|1
+7036|Dynamics of Microbial Systems|||3
+7037|Instrumentation and Analytical Methods in Bioengineering|202||0
+7045|Combinatorial Biotechnology|||0
+7046|Current Topics in Biochemical Engineering and Biotechnology|||0
+7054|Optics Within Life Science|302||1
+7070|Bioethics and Communication|102||0
+7071|Microbial Biochemistry and Molecular Biology|302||0
+7072|Data Analytics and Informatics for Biotechnology|202||3
+7073|Applied Mathematics for Biochemical Engineering|||3
+7074|Biomolecular Engineering|302||0
+7075|Bioreaction Engineering|303|BBL7773|2
+7142|Biological Waste Treatment|302||1
+7147|Bionanotechnology|||0
+7149|Cancer Cell Biology|302||0
+7157|Electromicrobiology and Bioelectrochemical Systems|||2
+#CHL
+1000|Introduction to Chemical Engineering|100||0
+1001|Transport Phenomena|310||3|BBL2103
+1002|Material and Energy Balances|210||1|BBL1201
+2001|Numerical Analysis for Chemical Engineers|302||3|MEL7305 MTP3090 MTL5009 MTL8251
+2002|Chemical Engineering Thermodynamics|310||2|MEL1140 ESL1140 AML1050 MEL2011 CML1033 MLL2001
+2003|Fluid Mechanics|||3|BBL2103 CVL1701 AML2020 MEL2012
+2004|Heat and Mass Transfer|310|CHL1001|2|MEL3012 AML2080 ESL2044 MEL3411 BBL2204 ESL7260
+2005|Introduction to Chemical Reaction Engineering|310|CHL1002|2
+2007|Electrochemical Technology|||2|CHL7405 MEL7414 ESL7660 BML8860
+2008|Chemical Materials Technology|||1
+7001|Experimental Techniques for Chemical Engineers|202||2
+7002|Computational Techniques for Chemical Engineers|202||3
+7003|Sustainable Process Engineering|||1
+7004|Quality Management in Process Industries|||2
+7005|Advanced Chemical Reaction Engineering||CHL2005&CHL3005|2
+7006|Advanced Transport Phenomena||CHL1001|3
+7007|Advanced Chemical Engineering Thermodynamics||CHL2002|3
+7009|Professional Ethics in Chemical Engineering|100||0
+7102|Drug Delivery for Chemical Engineers|||1
+7104|Bioprocessing and Bioseparations||CHL1001|1
+7201|Advanced Process Data Analytics||CHL7002/CHL3001|2
+7204|Process Optimization||CHL3004&CHL3005|3
+7207|Fundamentals of Computational Fluid Dynamics|202|CHL2001&CHL2003|3
+7208|Applications of Computational Fluid Dynamics|202|CHL1001/AML2020|2
+7212|Membrane Science and Engineering||CHL1001&CHL2004|2
+7216|Chemical Engineering Mathematics||MTL1001&CHL1001|3
+7301|Nanoscale Engineering|||1
+7303|Crystal Engineering and Design||CHL2002|1
+7304|Heterogeneous Catalysis and Catalytic Reactors||CHL3005|2
+7309|Chemical Product Development and Commercialization|||1
+7311|Safety and Hazards in Process Industries||CHL3007|1
+7314|Structure and Properties of Polymers in Solutions|||3
+7401|CCUS for Sustainable Industrial and Energy Systems||CHL3007|1
+7402|Engineering and Nature-Based Solutions to Mitigate Climate Change||CHL2002&CHL2004|1
+7404|Sustainable Polymer Science and Technology|||1
+7405|Principles of Electrochemical Engineering|||2
+7407|Hydrogen, Electrolyser, and Fuel Cell Technology|||2
+7408|Electrochemical Conversion and Storage Devices|||1
+7416|Petroleum Refinery Engineering||CHL3005&CHL3004|1
+7417|Natural Gas Processing||CHL2004&CHL3004|1
+7504|Transport Phenomena in Complex Fluids||CHL1001|2
+7505|Rheology of Complex Fluids||CHL2003|2
+7506|Complex Fluids Technology|||0
+7507|Interfacial Engineering||CHL1001&CHL2002|1
+7508|Fundamentals of Capillarity and Wetting||CHL2003|2
+7509|Introduction to Microfluidics and Microfabrication||CHL2003|2
+7510|Microhydrodynamics and its Applications in Biological Systems||CHL2003|3
+7901|Selected Topics in Chemical Engineering - I|100||0
+7902|Selected Topics in Chemical Engineering - II|200||0
+7903|Selected Topics in Chemical Engineering - III|||0
+8009|Professional Ethics in Chemical Engineering|100||0
+#CHV
+7904|Recent Advances in Chemical Engineering|100||0
+#CML
+1001|Structural Insights into Atoms and Molecules|210||3
+1002|The Art and Science of Building Molecules and Materials|210||1
+1033|Thermodynamics and Chemical Kinetics|310||2
+2031|Stereochemistry and Physical Organic Chemistry|||1
+2032|Basic Inorganic Chemistry|||1
+2034|Quantitative and Instrumental Analysis|||1
+2041|Organic Synthesis|||0
+2042|Group Theory and Main Group Chemistry|||2
+3080|Sustainable Chemistry and Chemical Processes|||1
+7011|Advanced Analytical Instrumentation Techniques|||1
+7012|Data Analysis and Cheminformatics|||2
+7013|Design and Synthesis of Molecules and Materials|||0
+7014|Applied Spectroscopy|||1
+7022|Chemical Separation and Electroanalytical Methods|||1
+7029|Materials Characterization|||1
+7033|Chemistry of Industrial Catalysis|||0
+7038|Applications of P-Block Elements and Their Compounds|||0
+7040|Chemistry of Heterocyclic Compounds|||0
+7041|Organo and Organometallic Catalysis|||0
+7042|Reagents in Synthetic Transformations|||0
+7044|Advance Physical Organic Chemistry|||2
+7211|Machine Learning for Chemists|||3
+7234|Chemistry of Nanostructured Materials|||1
+#CMP
+1000|Chemistry Laboratory|004||0
+2031|Phys Chem Laboratory I: Thermodynamic and Quantitative Lab|004||1
+2042|Organic Chemistry Laboratory I: Identification, Estimation and Purification of Organic Compounds|004||0
+7011|Lab on Synthesis and Analysis|006||0
+7028|Lab on Instrumentation in Material Characterization|006||0
+#CVL
+1301|Surveying and Remote Sensing|200||1
+1501|Mechanics of Solids|200||2
+1701|Mechanics of Fluids|200||2
+2001|Climate Change and Adaptation|200||1
+2201|Sustainable Water and Sewerage Systems|||1
+2401|Geological Engineering|200||1
+2402|Geotechnical Engineering - I|||2
+2502|Analysis of Determinate Structures||CVL1501|2
+2503|Analysis of Indeterminate Structures|200|CVL2502|2
+2601|Traffic and Transportation Planning|200|CVL1301|1
+2702|Hydraulics||CVL1701|2
+7031|Quantitative Methods in Construction|||2
+7051|Data Analysis for Transportation Engineers|302||3
+7052|Transportation Cyberphysical Systems|202||2
+7071|Environmental Quality Modeling|202||2
+7072|Environmental Systems Analysis and Decision Making|||2
+7201|Engineering Behaviour of Soils|302||1
+7202|Site Investigations and Foundation Design|302||1
+7203|Ground Improvement and Geosynthetics|||1
+7204|Geoenvironmental Engineering|||1
+7205|Soil Dynamics and Earthquake Geotechnical Engineering|302||2
+7206|Finite Element Method in Geotechnical Engg.|||3
+7207|Slope Stability and Retaining Structures|||2
+7301|Construction Project Management|||1
+7310|Professional Ethics in Civil Engineering|100||0
+7374|Construction Contracts and Procurement Methods|||0
+7375|Construction Economics and Accounts|||2
+7378|Building Services and Lifecycle Management|||1
+7379|Formwork and Scaffold Engineering|||1
+7411|Advanced Structural Analysis|||3
+7412|Structural Dynamics|||3
+7413|Finite Element Methods in Structural Engineering|202||3
+7414|Solid Mechanics in Structural Engineering|||3
+7421|Theory of Concrete Structures||CVL3504|2
+7422|Theory of Steel Structures||CVL3505|2
+7423|Earthquake Resistant Design of Structures||CVL3504&CVL7412|2
+7453|Analysis and Design of Machine Foundations|202|CVL7412|2
+7454|Analytical and Computational Methods in Civil Engineering|||3
+7457|Concrete Mechanics|||3
+7460|Design of Tall Buildings|||2
+7461|Fire Engineering and Design|||1
+7465|Structural Safety and Reliability||CVL2503|3
+7471|Advanced Concrete Technology|||0
+7474|Fracture and Failure of Structures|||3
+7477|Uncertainty Quantification in Structural Engineering|||3
+7501|Pavement Materials and Systems|302||0
+7502|Urban Transportation Systems Planning|302||2
+7503|Traffic Engineering|302||1
+7511|Management of Transportation Infrastructure Systems|202|CVL7501|1
+7540|Airport Planning and Operations|||1
+7542|Transportation Economics||CVL7502|1
+7555|Transportation Network Optimization||CVL7502|3
+7601|Engineering Properties of Rocks and Rock Masses|302||1
+7602|Engineering & Structural Geology|302||1
+7603|Analysis and Design of Tunnels|302|CVL7201/CVL7601|2
+7604|Slopes & Foundations in Rocks||CVL7601/CVL7602|1
+7703|Water Engineering|||2
+7704|Solid Waste Engineering and Management|||0
+7705|Air-Noise Pollution and Climate|202||1
+7706|Wastewater Engineering and Management|||2
+7709|Emerging Technologies for Environmental Management|||0
+7735|Sustainability Assessment and Green Building Design|||1
+7737|Building Sciences|||2
+7801|Hydrologic Processes and Modelling|||2
+7802|Advanced Hydraulics|||3
+7803|Groundwater Hydrology|||2
+7804|Computational Methods in Water Resources Engineering|||3
+7805|Optimization Techniques in Water Resources|||3
+7811|Stochastic Hydrology|||3
+7813|Economic Aspects of Water Resources Development|||2
+7814|Groundwater Flow and Pollution Modelling|||2
+7816|Water Resources Systems|||2
+7820|Hydrologic Applications of Remote Sensing|202||1
+7999|Lean Construction Practices and Equipment|||0
+8201|Constitutive Modelling in Geotechnics||CVL7201/CVL7601|3
+8204|Life Cycle Assessment and Circular Economy|||1
+8374|Quality & Safety in Construction|||0
+8452|Atomistic & Multiscale Modelling of Materials|||2
+8454|Waves Through Periodic Structures and Metamaterials||CVL7412|3
+8456|Structural Health Monitoring|202|CVL7412&CVP7412|2
+8459|Durability and Repair of Concrete Structures|||1
+8460|Wind-Resistant Design of Structures||CVL7412|2
+8510|Viscoelastic Behavior of Bituminous Materials||CVL7501|2
+8520|Discrete Choice Methods for Travel Demand Analysis|202||2
+8530|Traffic Flow Modelling||CVL7503|2
+8531|Pedestrian Dynamics|||2
+8532|Geometric Design of Roads|202|CVL7502|1
+8550|Traffic Assignment and its Applications||CVL7502|2
+8555|Large-Scale Transportation Systems Optimization||CVL7555|3
+8601|Numerical and Computer Methods in Geomechanics||CVL7206|3
+8681|Emerging Topics in Rock Engg and Underground Structures||CVL7601&CVL7602|0
+8703|Indoor Environmental Quality: Theory and Practice|202||1
+8704|Particle Dynamics for Engineers|||2
+8705|Design of Water and Wastewater Treatment Plants|202||1
+8707|Environmental Impact Assessment|||0
+8708|Fate of Emerging Contaminants in the Environment|||1
+8710|Thermal Treatment Techniques for Waste Management|||2
+8711|Industrial Waste Management|||1
+8715|Risk-Based Environmental Project Management|202||2
+8812|Artificial Intelligence and Machine Learning for Water and Climate|202||2
+8814|Climate Resilient Design and Management in Water Resources|||1
+#CVP
+1301|Surveying and Remote Sensing Laboratory|002|CVL1301|1
+2201|Sustainable Water and Sewerage Systems Laboratory|002||1
+2401|Geological Engineering Lab|002||0
+2402|Soil Mechanics Lab|002||0
+2502|Solid Mechanics and Structural Analysis Laboratory|002|CVL1501&CVL2502|2
+2601|Traffic Engineering and Transportation Planning Laboratory|002|CVP1301|1
+2702|Fluid Mechanics and Hydraulics Lab|002||1
+7201|Soil Engineering Laboratory|006||1
+7412|Structural Dynamics Laboratory|003||2
+7421|Concrete Structures Laboratory|003||1
+7601|Rock Mechanics Lab|006||1
+7701|Environmental Engineering Laboratory I|004||1
+7702|Environmental Engineering Laboratory II|004||1
+7707|Field Visit to Environmental Facilities|001||0
+7772|Computational Laboratory: Digital Construction Studio|004||1
+7801|Hydraulic Modelling Laboratory|104||2
+7802|Hydrological Simulation Laboratory|104||2
+8201|Geoenvironmental and Geotechnical Engineering Lab|006|CVP7201|1
+8601|Advanced Rock Mechanics Lab|006|CVP7601|1
+#DDL
+2000|Ergonomics and Human Factors|202||1
+2001|Methods for Design Thinking|202||0
+2007|Design Process|202|DDP1001&DDP1002&DDP1003&DDP1007&DDP1008&DDP1004|0
+2008|Design Research|202||1
+2111|Understanding Design and Environment|202||0
+2120|Behavioural Design|202||0
+3003|Systems Design|202|DDP1002&DDL2007&DDL2008|1
+7000|Systematic Product Design and Development|||1
+7007|Research Methods for Design|202||2
+7025|Information Design & Data Visualization|202|(DDP1005&DDP7004&DDP7001)/(DDP1001&DDP1002&DDP1005&DDP1007)|2
+7026|Applied Behavioural Design|202||0
+7068|Design Research Methodology|202|DDP7001/DDL2007|1
+8000|DRM, a Methodology for Research into Design|302||1
+8021|Design History, Culture and Studies|202||0
+#DDP
+1001|Drawing and Visualisation|106||1
+1002|Fundamentals of Design|106||0
+1003|Form and Material Exploration|106||0
+1004|Human Factors in Design - 1|202||1
+1005|Image Making|106|DDP1001&DDP1002&DDP1003&DDP1004|0
+1006|Prototyping|106||1
+1007|Typography|106|DDP1002&DDP1001|0
+1008|Design History|104||0
+1011|Human Factors in Design - 2|202|DDP1004|1
+1026|Introduction to Design|106||0
+2001|Studio I: Industrial Design|106|DDP1002&DDP1001&DDP1003&DDP1006|1
+2002|Studio II: Industrial Design|106|DDP2001|1
+2003|Studio-1 Communication Design|106|DDP1001&DDP1002&DDP1005&DDP1007|0
+2004|Studio-II Communication Design|106|DDP2003&DDP1005&DDP1002&DDP1001|0
+2005|Studio I: Interaction Design (IxD)|106|DDP1002&DDP1004&DDP1007&DDP1005|0
+2006|Studio II: Interaction Design (IxD)|106|DDP1002&DDP1006&DDP1011&DDP2005|0
+2009|Design Futures|104|DDP1002&DDP1003&DDP1004|0
+2110|Aesthetics in Design|202||0
+2121|Computer Aided Design|104||1
+2201|Materials and Prototyping|104|COL1000&MCP1102&MCP1101|1
+2280|Art and Craft Practicum|002||0
+7001|Design Foundation|104||1
+7002|Human Factors in Design - 1|202||1
+7003|Form and Structure|104||1
+7004|Typography and Visual Language|104||0
+7005|Interaction and Interfaces|104||0
+7010|Human Factors in Design - 2|202|DDP7002|2
+7011|Advanced Typography|104|DDP1007/DDP7004|0
+7012|Game Design Fundamentals|104||0
+7017|Product Detailing|104|DDP7001&DDP7002&DDP7003|1
+7042|Universal Design|202|(DDP1004&DDP1011)/DDP1010/DDP7002|1
+7102|UI Design Principles and Practice|104||0
+7123|Design for Environmental Change|202||0
+7124|Empathy and Environment|202||0
+7740|CoDesign and Participatory Futures|104||0
+8008|Speculative Design|104||0
+#ELL
+1000|Introduction to Electrical Engineering|212||1
+1001|Circuit Theory|310||2|ELL1000
+1205|Signals and Systems|310||3
+1401|Digital Electronics|302||1
+2100|Systems and Control|310|ELL1205|2|MEL3011 CHL3006
+2201|Optimization and Machine Learning|||3|ELL7285 AIL7013
+2303|Semiconductor Materials and Interfaces|||2|PYL7002 ESL2020
+2304|Semiconductor Devices||ELL2303|1|PYL7002 ESL2020 ELL7302
+2400|Electromagnetic Fields and Waves||PYL1001|3|ELL7311
+2418|Digital Signal Processing||ELL1205|3|ELL7420
+2500|Electromechanical Energy Conversion|310|ELL1001|2
+2501|Power Electronics||ELL1001|2
+2600|Power Systems|310|ELL2500|2
+3303|Semiconductor Device Technology||ELL2403/MLL3001/PYL005/ELL1000/ESL2020|1|ELL7303
+7000|Professional Ethics in Electrical Engineering|100||0
+7001|Research Communication For Electrical Engineers|100||0
+7027|Digital Communication and Information Systems|||3
+7028|Optoelectronic Instrumentation and Packaging|||1
+7100|Mathematical Foundation of Learning and Control|||3
+7101|Linear Systems|||3
+7102|Stochastic Processes and Filtering|||3
+7122|Control of Networked & Complex Systems|||3
+7123|Systems Biology|||2
+7124|Optimization for Learning and Control|||3
+7125|Control of Robotic Systems|||2
+7280|Mathematical Foundations for Systems and Learning|||3
+7281|Software Fundamentals of Computing and Intelligent Systems|||1
+7282|Application-Specific Computer Architectures|||0
+7283|Embedded Systems|||0
+7284|Machine Learning Systems Engineering|||1
+7285|Machine Learning and Optimization|||3
+7286|Introduction to Machine Learning|||2
+7289|Graph Machine Learning|302|ELL7280 ELL7284 AIL7001 COL7341|3
+7293|Computer Vision|||2
+7301|Digital CMOS VLSI Design|||1
+7302|Semiconductor Microelectronics|||3
+7303|Semiconductor Device Technology|||1
+7304|Analog Circuit Design|||1
+7305|Analog IC Design|||1
+7306|Semiconductor Optoelectronic Devices||ELL7302/ELL2403/MLL3001/PYL005/ELL2003|2
+7308|Electronic Measurements|102||1
+7311|Microwave Theory and Techniques||ELL2300|3
+7314|VLSI Data Conversion Circuit Design||(ELL7304)/(ELL3405&ELL3406)/(ELL3405&ELL3407)|1
+7315|Power Management IC Design||(ELL3405&ELL3406)/(ELL3405&ELL3407)/ELL7304/ELL7501|1
+7320|Fundamentals of Microelectronic Device and Systems Packaging|||1
+7325|Introduction to Sensors Technology|||1
+7328|Applied VLSI Design||ELL1401|1
+7332|Introduction to MEMS Design|||2
+7342|SPICE-PDK Compact Device Models for Silicon IC Design Simulations|302|ELL7302/ELL1401/ELL2003/ELL7303/CRL7022/PYL7002|1
+7345|Quantum Electronics|||3
+7349|Semiconductor Memory Design||ELL7301/ELL7328|1
+7355|Frequency Synthesizer IC Design||ELL3405|2
+7380|Micro- and Nano- Photonics|||3
+7391|VLSI Design Automation||ELL1401/ELL7304/ELL7301|3
+7400|Signal Theory|||3
+7401|Digital Communications|||3
+7402|Detection and Estimation Theory|||3
+7403|Computer Communication Networks|302||2
+7405|Basic Information Theory|||3
+7406|Coding Theory||ELL7027/ELL7401|2
+7410|Statistical Signal Processing||ELL7400|3
+7411|Wireless Communications||ELL7400&ELL7401|2
+7412|Multichannel Signal Processing|||2
+7413|Microwave Theory and Techniques||ELL2400|2
+7414|Selected Topics in Communication and Signal Processing - I|||0
+7420|Advanced Digital Signal Processing||ELL1205|3
+7437|Fiber-Optic Communication Systems|||2
+7450|Machine Learning for Wireless Communications|302|ELL7400/MTL1106|2
+7500|Modeling and Analysis of Electrical Machines|||2
+7501|DC-DC Converters and Line Frequency Rectifiers|302||2
+7502|PWM Rectifiers and Inverters|||1
+7503|Electric Drive Systems|302|ELL7500|2
+7504|Digital Control of Power Electronic Systems|||3
+7505|Electric Vehicle Systems|||1
+7506|Switched-Mode Power Conversion||ELL2501|2
+7516|Computer Aided Design of Electrical Machines|||2
+7517|High Power Module Packaging for WBG Devices|||1
+7521|Power Quality|||2
+7569|Electrical Systems for Construction Industries|302||1
+7600|Advanced Power System Analysis and Optimization|||3
+7601|Advanced Power System Protection|||1
+7602|Power Systems Dynamics, Operation and Control|||2
+7603|Elements of Smart and Sustainable Power Systems|||1
+7604|Advanced Distribution System Analysis||ELL7600/ELL2600|2
+7605|Immersion Course for Industry Practices|200||0
+7606|Electricity Markets and Power System Operations|||1
+8100|Nonlinear Control Systems|||3
+8101|Learning-Based Control||ELL7101|2
+8102|Optimal Control|||3
+8120|Model Reduction for Control|||3
+8197|Advanced Topics in Systems and Control|||0
+8198|Advanced Topics in Learning and Control|||0
+8199|Special Topics in Systems and Control|||0
+8200|Selected Topics in Computing and Intelligent Systems|||0
+8224|Information Visualization|||1
+8284|Natural Language Processing|||1
+8287|Cloud Computing|||0
+8290|Computational Neuroscience|||2
+8296|Mobile Computing|||0
+8299|Large Language Models|||1
+8320|Special Topics in IEC I|||0
+8333|CMOS RF IC Design||ELL3405|2
+8415|MIMO Wireless Communication||ELL7401|3
+8416|Wireless Optical Communication|||3
+8521|Advanced Topics in Power Electronics|||1
+8600|Selected Topics in Power Systems|||0
+#ELP
+1001|Circuits Laboratory|002|ELL1001|1
+2500|Electromechanical Energy Conversion Laboratory|003|ELL2500|0
+7100|Autonomous Systems & Control Laboratory|006||0
+7301|VLSI Design Lab - I|006||0
+7302|VLSI Design Lab - II|006||0
+7342|On-Wafer Device Characterization Laboratory|006|ELL7302/ELL7303/CRP7023/ELL2003/PYL7001/ELL7342|1
+7411|Wireless Communications Laboratory|014|ELL7401|1
+7420|Telecommunication Networks Laboratory|014||0
+7500|Electrical Machines Laboratory|003||0
+7501|Advanced Power Electronics Laboratory|003||0
+7503|Electric Vehicle and Drives Laboratory|003||0
+7504|Digital Control of Power Converters Lab|003||1
+7600|Advanced Power System Analysis and Optimization Lab|004||1
+7601|Power System Dynamics, Operation and Control Lab|004||0
+7602|Smart Grid Laboratory|004||0
+8100|Systems Learning & Control Laboratory|016||1
+#ESL
+1000|Energy Resources and Utilization|310||1
+2020|Semiconductors for Energy Systems|||2
+2044|Thermo-Fluids for Energy Systems|310||3
+2060|Circuit Analysis and Control Systems||ELL1000|3
+2061|Electrical Machines||ELL1000|2
+2100|Fundamentals of Energy Engineering|310|ESL1000|1
+2462|Electronics and Embedded Systems|202|ELL1000|2
+2463|Power Electronics and Motor Drives|310|ELL1000|2
+7002|Introduction to the Project Management|||1
+7127|Energy and Environment|||1
+7134|Nuclear Energy|||2
+7176|Industrial Energy & Environment Analysis|||2
+7184|Cogeneration and Energy Efficiency|||2
+7211|Fuel Technology|||1
+7275|Liquid Sprays for Energy Sector and Industrial Applications|||2
+7329|Renewable Energy and Environment|||1
+7339|Bioenergy: Resources, Technologies and Applications|||1
+7340|Non-Conventional Sources of Energy|||1
+7346|Hydrogen Energy|||2
+7352|Emerging Materials for Next Generation Photovoltaic Applications|||2
+7355|Solar Photovoltaic Devices and Systems|||2
+7365|Solar Thermal and Photovoltaic Technologies|||2
+7368|Wind and Small Hydro Energy Systems|||2
+7390|Atomistic Simulations for Energy Applications|202||3
+7415|Electrical Energy Management Systems|||2
+7421|Pulse Width Modulation Techniques and AC Motor Drives|||3
+7497|Operation of Renewable Integrated Electrical Energy Systems|302||3
+7537|Plasma Based Materials Processing|||1
+7544|Plasmas for Energy and Environment|||1
+7672|Energy Storage|||2
+7673|Battery Storage|||1
+7742|Economics and Financing of Renewable Energy Systems|||2
+7756|Energy Policy and Planning|||2
+7774|Quantitative Methods for Energy Management and Planning|||3
+8455|Solar Photovoltaic Power Generation|||2
+#ESP
+7128|Energy & Environment Laboratory|006||1
+7305|Renewable Energy Laboratory|006||1
+#HSL
+2100|Introduction to Economics|||1
+2102|Macroeconomics|||1
+2501|Indian Epistemology|||0|HSL6502 HSL7501
+2510|Philosophy Through Puzzles and Paradoxes|||1
+2605|Sociological Perspectives on Organisations|||0
+2710|Words in the World|||2
+2742|Fundamentals of Language Sciences|||2
+7011|Advanced Microeconomics|||3
+7101|Global Health Economics|||1
+7104|Potential and Perils of the Digital Economy|||1
+7111|Macro Development Economics|||1
+7112|Political Economy of Development|||0
+7113|Advanced Macroeconomics|||3
+7114|International Trade|||2
+7115|Time Series Econometrics and Forecasting|||2
+7117|Game Theory|||3
+7118|Stratification Economics|||1
+7120|Advanced Econometrics|||2
+7121|Advanced Probability and Statistical Inference|||3
+7200|Programming for Digital Humanities|102||0
+7201|Historical Concepts and Methods|||0
+7431|What is a Text|||0
+7435|Critical Caste Studies: Culture, Society, and Thought|||0
+7500|Critical Reading in Philosophical Texts|||0
+7520|Philosophy of Science|||1
+7555|Fascism: Philosophical Perspectives|||0
+7611|Anthropology of Disability|||0
+7641|Psychological Interventions|210||0
+7649|Sociological Theory|||0
+7676|Affective Science|||0
+7701|Acoustic Phonetics|202||1
+7702|Computational Linguistics|||1
+7703|Data-Driven Analysis and Tools for Linguistic Research|202||2
+7721|The Architecture of Syntax: Theory and Evidence|||0
+7723|Morphology|||0
+7745|Introduction to Psycholinguistics|||0
+7880|Social and Cultural Construction of Emotions|||0
+7901|Computational Cognition|||1
+7910|Human Learning|||0
+7911|Principles of Cognitive Neuroscience|302||0
+8101|Political Economy of Official Statistics|||1
+8102|Advanced Topics in Economics|||0
+8103|Research Methods in Economics|104||2
+8200|Narratology: Foundations, Domains, Frontiers|||0
+8434|Literature and the City|||0
+8435|Modern Indian Theatre|||0
+8500|Advanced Topics in Philosophy|||0
+8501|Buddhist Philosophy|||0
+8530|Minds and Machines|||1
+8645|Ethnography: Theory, Practice and Critique|||0
+8680|Advanced Topics in Sociology|||0
+8700|Advanced Topics in Linguistics|||0
+8708|Advanced Topics in Psychology|||1
+8901|Approaches in Science and Technology Studies|||0
+#HSV
+7204|Media, Fictionality, and Real World Impact|0.5-0-1||0

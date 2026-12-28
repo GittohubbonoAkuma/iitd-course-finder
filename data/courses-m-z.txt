@@ -1,0 +1,677 @@
+#MSL
+7023|Telecommunications Systems Management|||0
+7101|Financial Reporting and Analysis|1.5-0-0||1
+7102|Managerial Accounting and Decision Making|1.5-0-0||2
+7103|Corporate Finance|1.5-0-0||2
+7111|Security Analysis and Portfolio Management - 2|1.5-0-0||2
+7123|Foundations in Financial Technology|1.5-0-0|MSL7101|1
+7124|Corporate Governance and CSR|1.5-0-0||0
+7205|Microeconomics for Managers|1.5-0-0||2
+7211|Macroeconomic Dynamics|||3
+7219|Financial Econometrics|||3
+7301|Information Systems for Managers|1.5-0-0||0
+7303|Essentials of AI/ML Applications for Business|1.5-0-0||1
+7313|Digital Marketing - Search Engines and Web 3.0 Ecosystems|1.5-0-0||0
+7314|Digital Marketing - Social Media and Metaverse Ecosystems|1.5-0-0||1
+7318|Data Visualization for Managers|1.5-0-0||1
+7322|Managing Technology Platforms|1.5-0-0||1
+7323|Designing Digital Markets|1.5-0-0||1
+7336|Blockchain and Business Applications|1.5-0-0||0
+7342|Emerging Topics in Information Systems|1.5-0-0||0
+7501|Human Resource Management Systems|1.5-0-0||0
+7502|Ethical and Responsible Management|1.5-0-0||0
+7503|Managerial Communication|1.5-0-0||0
+7514|Career Management Strategies|1.5-0-0||0
+7530|Management Research Communication|202||0
+7701|Strategic Management I (Strategic Formulation)|1.5-0-0||0
+7702|Strategic Management - II (Strategy Implementation)|1.5-0-0||0
+7711|Strategic Leadership|1.5-0-0|MSL7701 & MSL7702|0
+7713|Strategic Change and Flexibility|1.5-0-0|MSL7701 & MSL7702|0
+7715|Strategic Alliances|1.5-0-0|MSL7701 & MSL7702|0
+7801|Managing Digital Transformation|1.5-0-0||0
+7861|Market Research||MSL9760|2
+8807|Brand Management||MSL7760|0
+8829|Current and Emerging Issues in Strategic Management|||0
+#MLL
+1001|Introduction to Materials Science and Engineering|302||1
+2001|Introduction to Thermodynamics of Materials|310||3|CML1033
+2002|Structure and Characterization of Materials|310||2|CML3067 CML7043
+2003|Introduction to Polymeric Materials|302||1|TXL2101
+2004|Phase Equilibria and Transformation|210|MLL2001|2|PYL7001 MLL7201
+2005|Mechanical Behaviour of Materials|310||2|MLL7202
+2006|Modern Data Analytics in Materials Science|202||2|MLL7302
+7000|Structure and Characterization of Materials|||0
+7001|Introduction to Computational Materials Science|202||3
+7002|Materials Processing|202||0
+7003|Materials for Sustainable Development|100||0
+7101|Polymer Chemistry|||1
+7102|Polymer Engineering and Rheology|302||2
+7103|Polymer Blends and Composites|200||1
+7104|Polymer Technology and Product Development|||0
+7106|Polymeric Nanomaterials and Nanocomposites|||0
+7109|Polymeric Coatings|||0
+7110|Biodegradable Polymeric Materials||MLL2003|0
+7111|Smart Polymeric Materials|||0
+7113|Advanced Polymer Characterization|||1
+7201|Phase Equilibria and Transformations|||2
+7202|Mechanical Behaviour of Materials|302||2
+7203|Advanced Glass and Ceramics|||1
+7204|Materials for Energy Applications|||0
+7205|Porous Materials|||1
+7208|Advanced Engineering Materials|||0
+7211|Diffusion and Kinetics|||2
+7213|Advanced Crystallography|||3
+7215|Creep and Superplasticity of Materials||MLL1001&MLL7202|1
+7302|Data Driven Methods for Materials Designing|202||2
+7304|Materials Simulation Methods Using High Performance Computing|202||2
+7401|Micro-Nano Fabrication in Materials Engineering|||1
+#MLP
+2007|Characterization Lab|004|MLL2002|0
+7105|Polymer Chemistry Laboratory|002||0
+#MTL
+1001|Mathematics I Calculus|310||3
+1002|Mathematics II Linear Algebra and Differential Equations|310||3
+1080|Discrete Mathematical Structures|310||2|COL1002
+2003|Optimization Methods and Applications|310||2|MEL2004 MTL5008 COL7156 MEL7101 CVL7055
+2004|Advanced Linear Algebra||MTL1002|3|MTL7860 MTL5002 ELL7100 COL7126
+2005|Algebra|310||3|MTL5001
+2006|Introduction to Probability and Stochastic Processes|310||2|MTL2008 MEL7102 MTL7725 ELL7400 MTL5005
+2007|Numerical Analysis and Computation|310||2|AML3000 MTL5009 MTL8251 PYL8000 PYL3025
+2008|Introduction to Probability and Statistics|310||2|MTL2006
+2022|Introduction to Analysis|310||3
+2042|Analysis and Design of Algorithms|310||2|COL2051 ELL7281 AIL7002
+3107|Topology|310||3|MTL6507
+3111|Functional Analysis and Applications|310||3|MTL5007
+3176|Graph Algorithms|310|MTL2042/COL2051|2
+3190|Statistical Inference|310|MTL1108/MTL1106|2
+7012|Computational Methods for Differential Equations|302|MTL2007|3
+7030|Fundamentals of Cryptography|302|MTL2005/MTL5001|2
+7146|Methods of Applied Mathematics|||3
+7237|Introduction to Differential Geometry|||3
+7239|Representation Theory of Finite Groups||MTL2005/MTL5001|3
+7244|Mathematical Theory for Error Correcting Codes||MTL2005/MTL5001|3
+7246|Combinatorics|||3
+7255|Algebraic Curves||MTL2005&MTL3107|3
+7257|Introduction to Algebraic Topology|||3
+7258|Introduction to Differential Topology|||3
+7281|Finite Element Theory and Applications||(MTL5007&MTL5009)/(MTL2007&MTL3111)|3
+7455|Partial Differential Equations|||3
+7717|Fuzzy Sets and Applications|302||2
+7725|Stochastic Processes and its Applications||MTL5005/MTL2006/MTL2008|2
+7732|Financial Mathematics|302||2
+7733|Stochastic of Finance||MTL2006/MTL2008/MTL5005|2
+7735|Introduction to Number Theory|310||3
+7736|Analytic Number Theory||MTL3122/MTL6001|3
+7737|Algebraic Number Theory||MTL2005/MTL5001|3
+7738|Commutative Algebra||MTL2005/MTL5002/MTL2004/MTL5001|3
+7741|Fractal Geometry||MTL2022/MTL5003|3
+7743|Fourier Analysis|||3
+7744|Applied Harmonic Analysis|||3
+7750|Abstract Harmonic Analysis|||3
+7761|Basic Ergodic Theory||MTL2022, MTL3107, MTL6507|3
+7763|Introduction to Game Theory|||2
+7766|Multivariate Statistical Analysis||MTL2006/MTL2008/MTL5011/AIL7001/HSL5013|3
+7768|Graph Theory|||3
+7770|Combinatorial Optimization||MTL2003/MTL5008|3
+7777|Introduction to Statistical Learning|202|MTL3190/HSL5013/MCL7102|2
+7778|Bayesian Statistics and Modelling||MTL3190/AIL7051/HSL5013/MEL7102/MTL5011/ESL3172|2
+7783|Theory of Computation|310||3
+7799|Mathematical Analysis in Learning Theory|||3
+7848|Pseudodifferential Operators with Application in PDE|||3
+7860|Linear Algebra II|||3
+7890|Optimization Algorithms|302||3
+8305|Modern Methods in Partial Differential Equations|||3
+8880|Parameterized Algorithms for NP-hard Problems|||2
+#MEL
+1002|Engineering Mechanics|310||2
+1140|Thermodynamics|302||2
+2001|Solid Mechanics|302||2
+2002|Kinematics and Dynamics of Machines|302||2
+2003|Mechanical Engineering Design and Drawing|202||1
+2004|Operations Research|||3|MTL2003
+2011|Engineering Thermodynamics|310||2|MEL1140 CHL2002 AML1050 ESL1140
+2012|Fluid Mechanics|310|MEL1002|2
+2014|Energy Systems|310||1
+2015|Manufacturing Processes - I|302||1
+2021|Near Net Shape Manufacturing|301||1
+2022|Metal Forming and Press Tools|301||2
+2023|Welding and Allied Processes|301||1
+2024|Thermal Science for Manufacturing|310||2|MEL1140 MEL3012
+3012|Heat and Mass Transfer|310||2|CHL2004 AML2080
+7001|Professional Ethics for Mechanical Engineers|100||0
+7002|Fundamentals of Elastic Metamaterial||MCL3001|2
+7101|Mathematical Programming|||3
+7102|Probability and Statistics|||3
+7103|Operations Planning and Control|||2
+7111|Integer Programming|||3
+7115|Network Models for Public Systems|||2
+7116|Optimization|||3
+7118|Reinforcement Learning|||2
+7120|Introduction to Stochastic Modeling and Simulation|||3
+7121|Pricing and Revenue Management||MEL3025/MTL2008|2
+7125|Stochastic Simulation Development and Analysis|||2
+7126|Special Topics in IEOR|||1
+7201|Advanced Solid Mechanics|||3
+7202|Mechanical System Design|202||1
+7203|Optimum Design|202||2
+7204|Vibration Engineering|202||3
+7205|Dynamics and Control|||3
+7206|Finite Element Method|202||3
+7211|Robotics|||3
+7213|Automotive Structural Design|202||2
+7215|Acoustics and Noise Control|||2
+7216|Machine Learning for Computational Design|202||2
+7225|Design Principles for Precision|202||1
+7231|Nanomechanics|202||2
+7232|Orthopedic Biomechanics and Implant Design|202||1
+7301|Metal Forming Technology|302||2
+7302|Machining Science and Technology|302||1
+7303|Welding Science and Technology|302||1
+7304|Metrology|202||1
+7305|Computational Methods|202||3
+7306|Additive Manufacturing|302||1
+7307|Smart Manufacturing|302||1
+7330|Special Topics in Manufacturing|||1
+7331|Processing and Mechanics of Composite Materials|302||2
+7332|Special Topics in Manufacturing - I|100||1
+7333|Special Topics in Manufacturing - II|200||1
+7401|Advanced Thermodynamics||MCL140|3
+7402|Advanced Fluid Mechanics|||3
+7403|Applied Mathematics for Thermofluids|||3
+7404|Experimental Methods for Thermofluids|202||2
+7405|Convective Heat Transfer|||3
+7406|Scientific Computing for Thermofluids|202||3
+7412|Thermal Turbomachines|302||2
+7413|Radiative Heat Transfer|||3
+7414|Electrochemical Energy Systems|||2
+7415|Lattice Boltzmann Method|202||3
+7419|Computational Heat Transfer|302||3
+7421|Aerodynamics of Flight|302||3
+7423|Thermal Design|302||2
+7424|Combustion|||2
+7428|Combustion Kinetics|202||2
+7429|Advanced Power Generation Systems|||2
+7430|Heat Exchangers|302||2
+7431|Gas Dynamics|302||3
+7432|Introduction to Microfluidics|302||3
+7433|Air Pollution: Sources and Apportionment|||2
+8263|Experimental Modal Analysis|202||2
+8418|Heating, Ventilating and Air-Conditioning (HVAC) Technologies|310||1
+8828|Turbulent Combustion: Modelling and Applications|||2
+#MEP
+1000|Engineering Visualization|0.5-0-3||1
+1001|Manufacturing for Product Innovation|0.5-0-3||0
+2013|Thermofluids Laboratory|002||1
+7003|Research Communication|002||0
+#PYL
+1001|Introduction to Electrodynamics|210||2
+1002|Waves and Oscillations|210||2
+1003|Mechanics and Special Theory of Relativity|210||2
+1012|Mathematical Physics|310||3|PYL5053 MTL3122 MTL7743 MTL7146 AML2050
+2003|Classical Mechanics|310||3|PYL5051 PYL1003
+2004|Optics and Photonics|310||2
+2013|Quantum Mechanics I|310||3
+2014|Statistical Physics|310||2|CML3066 PYL5054
+2023|Electrodynamics|310||3|PYL1001 PYL5052
+2024|Quantum Mechanics II|310||3|PYL5056 CML3053
+3005|Artificial Intelligence and its Applications in Physics|310||2|AIL7024 ELL7286
+7001|Physical Foundations of Materials Science|||1
+7002|Physics of Semiconductor Devices|||1
+7003|Electronic Properties of Materials|||2
+7004|Science and Technology of Thin Films|||1
+7005|Introduction to Quantum Materials||PYL7003|2
+7047|Nonlinear Optics|||2
+7049|Quantum Information and Computation|||3
+7051|Optical Sources, Photometry and Metrology|||1
+7052|Laser Systems and Applications|||1
+7053|Optical System Design|202||2
+7055|Basic Optics and Optical Instrumentation|||1
+7057|Statistical and Quantum Optics|||3
+7060|Biomedical Optics and Biophotonics|||1
+7064|Quantum Communication|||2
+7070|Ultrafast Optics and Applications|||2
+7091|Fiber Optics|||2
+7093|Photonic Devices|||2
+7107|Characterisation Techniques for Materials|||1
+7120|Applied Superconductivity||(PYL5058&PYL5055)/(PYL3015&PYL2013)|2
+7123|Vacuum Science and Cryogenics|||1
+7124|Foundations of Spintronics||PYL7003|1
+7125|Surface Physics and Analysis|||1
+7126|Semiconductor Device Technology||PYL7002|1
+7127|Energy Materials and Devices|||1
+7130|Plasma Theory and Simulations||PYL2023|2
+7139|Computational Techniques for Solid State Materials|||3
+7140|Advanced Theory of Condensed Matter|||3
+7141|Quantum Field Theory 1|||3
+7142|Quantum Field Theory 2||PYL7141|3
+7143|Group Theory in Physics||PYL1012&PYL2013|3
+7144|The Standard Model of Elementary Particles||PYL7141&PYL7143|2
+7146|An Introduction to String Theory|||3
+7151|Astronomy and Astrophysics I||PYL2003&PYL2023|1
+7155|Electronic Transport in Low-Dimensional Systems||PYL1004/PYL5055|2
+7167|Atomic and Molecular Physics||PYL2013/PYL5055|2
+7171|Relativity and Gravitation||PYL2003&PYL2023|3
+7172|Extragalactic Astronomy and Cosmology||PYL7171|2
+7175|Magnetohydrodynamics and Fluid Plasma||PYL2003&PYL2023|3
+7176|Cold and Process Plasmas|||1
+7185|Advanced Statistical Mechanics|||3
+7186|Non-Equilibrium Statistical Mechanics|||2
+7190|Integrated Optics|||2
+7195|Optics and Laser Engineering|||2
+7292|Optical and Quantum Electronics|||2
+7545|Topology in Condensed Matter Physics||(PYL2013/PYL5055)&PYL3015|3
+7560|Fourier Optics and Holography|||2
+7590|Computational Optical Imaging|||2
+8000|Numerical and Computational Methods in Research|302||3
+8191|Fiber Optic Components and Devices||PYL7091|2
+#PYP
+1000|Physics Laboratory|004||1
+2003|Engineering Physics Laboratory-I|006||1
+2004|Engineering Physics Laboratory - II|006||1
+7001|Solid State Materials Laboratory|006||0
+7002|Quantum Materials Laboratory|006||0
+7061|Optical Fabrication and Metrology Laboratory|006||1
+7062|Advanced Optical Laboratory|006||1
+7064|Advanced Optical Workshop|006||1
+#TXD
+3501|Major Project-I|006|TXL2101/TXL3301/TXL3201/TXL3402|0
+4501|Major Project-II|0-0-12|TXD3501|0
+#TXL
+1101|Structure and Properties of Fibres|302||1
+2101|Chemistry and Physics of Polymers|||2
+2201|Yarn Manufacture I|||1
+2202|Yarn Manufacture II||TXL2201|1
+2301|Fabric Manufacture I|||1
+2401|Preparation and Colouration of Textiles I|||1
+3202|Yarn Structure and Characterization|||2
+3301|Fabric Manufacture II||TXL2301|1
+3401|Preparation and Colouration of Textiles-II|||1
+3402|Technology of Textile Finishing||TXL3101&TXP3101|1
+4301|Mechanics and Generative Design of Fabrics||TXL2301/TXL3301|2
+7101|Polymer and Fibre Physics|202||2
+7102|Polymer and Fibre Chemistry|202||1
+7103|Engineering of Melt Spun Fibers|||2
+7104|Engineering of Solution Spun Fibres|||2
+7151|High Performance and Specialty Fibres||TXL3101|1
+7201|Theory of Yarn Structure|||2
+7202|Mechanics of Yarn Formation|||3
+7301|Theory of Fabric Structure|||2
+7302|Advanced Fabric Manufacturing Technologies|||1
+7351|Nonwoven Processes and Products||TXL1101/TXL2301/TXL2201/TXL3201/TXL3301|1
+7352|Advanced Knitting||TXL1101/TXL2201/TXL3301/TXL2401|1
+7401|Advances in Finishing of Textiles|||1
+7402|Theory and Practice of Coloration|||2
+7403|Sustainability in Fibres and Textile Chemical Processing|||1
+7451|Technology of Textile Coating and Lamination|202|TXL2401&TXL3401&TXP2401&TXP3401&TXL3402|1
+7452|Colour Science|||2
+7453|Textile Auxiliaries|||1
+7501|Technical Textiles||TXL1101/TXL2201/TXL3201/TXL2301/TXL3301|0
+7502|Sustainability and Circularity in Textiles|200||1
+7551|Modelling and Simulation of Fibrous Assemblies|202|TXL1101/TXL2201/TXL3201/TXL2301/TXL3301|3
+7552|Science of Clothing Comfort|||2
+7553|Principles of Characterization of Functional and Technical Textiles|||1
+7554|Textile Reinforced Composites||TXL1101/TXL2201/TXL3201/TXL2301/TXL3301|2
+7555|Electronics and Controls for Textile Industry|302||2
+7556|Quality and Process Control in Textiles||TXL2301|2
+7557|Machine Learning in Textile and Fibre Engineering|||3
+7558|Heat and Mass Transport in Fibrous Materials|||3
+7559|Wearable E-Textiles||TXL2301/TXL3101/TXL2201/TXL2401|1
+7560|Life Cycle Assessment for Textiles||TXL2201/TXL2301/TXL3101/TXL3401|1
+7561|Design Thinking and Product Development||TXL1101/TXL2201/TXL2202/TXL2301/TXL3301|1
+7562|Functional and Smart Textiles||TXL1101&TXL2101&(TXL2201/TXL2301/TXP3101)|1
+7563|Science and Applications of Nanotechnology in Textiles|||1
+7565|Advanced Material Characterization Techniques||TXL1101&TXL2101&TXL2301/TXP3103|1
+7566|Design of Functional Clothing||TXL2201/TXL2301/TXL2401/TXL3402|1
+7601|Design of Experiments and Statistical Analysis||MTL2008|3
+7651|Entrepreneurship and Financial Management||TXL2301/TXL2201/TXL3101/TXL2401|2
+7652|Production and Operations Management in Textile Industry|||2
+7653|Supply Chain Design, Analytics and Management|||3
+7654|Medical Textiles|||0
+#TXP
+2201|Yarn Manufacture Laboratory-I|002||0
+2202|Yarn Manufacture Laboratory-II|002|TXP2201|0
+2301|Fabric Manufacture Laboratory-I|002|TXL2201&TXP2201|0
+2401|Textile Preparation and Dyeing Lab|002||0
+3101|Polymer to Fiber Engineering Lab|002|TXL1101&TXL2101|1
+3301|Fabric Manufacture Laboratory-II|002|TXL2301&TXP2301|0
+3401|Textile Printing and Finishing Lab|002||0
+7103|Fibre Manufacturing Lab|002||0
+7401|Textile Coloration and Finishing Lab|002||1
+7402|Analysis of Chemicals and Finished Textiles Lab|002||0
+7501|Evaluation of Textile Materials|002||0
+#TXV
+7003|Technology of Industrial Fabric Care|100||0
+#AIL
+2001|Introductory Data Science|302|MTL1108/MTL1106|2
+7001|Mathematical Foundations of MINDS|||3
+7002|Data Structures and Algorithms|302||2
+7014|Introduction to Optimization|||3
+7021|Deep Learning|302|AIL7024/AIL7025|2
+7022|Reinforcement Learning|302||2
+7023|Graph Machine Learning|302|AIL7001&AIL7024|3
+7024|Machine Learning|302|MTL1106/MTL2008|2
+7025|Introduction to Artificial Intelligence|302|COL1101|1
+7026|Data Mining|302||1
+7031|Deep Learning for Computer Vision|302||2
+7032|Natural Language Processing|302|COL7341/COL3341/COL7375/COL3333/COL7333/AIL7025/AIL7021/AIL7024|1
+7051|Bayesian Statistical Modelling and Computation|302|MTL1106/MTL2008|3
+7061|Computational Cognition|||0
+8021|Special Topics in Machine Learning I|302|AIL7024|2
+8022|Special Topics in Machine Learning II||AIL7024|2
+8027|Advanced Reinforcement Learning|302|AIL7024/AIL7025|2
+#AIV
+7090|Ethical Considerations in MINDS|100|AIL7025/AIL7024/AIL7001|0
+7091|Research Communication|100||0
+8061|Special Module in AI Applications|100||0
+#SBL
+1100|Introduction to Biology|200||0
+1102|Modern Biology: Principles and Applications|210|SBL1100|0
+7001|Biometry||(SBL1100/SBL1102)&SBP1100|3
+7002|Systems Biology||SBL1100/SBL1102|3
+7003|Advanced Cell Biology||(SBL1100/SBL1102)&SBP1100|0
+7004|Human Virology||SBL1100/SBL1102|0
+7005|Biology of Proteins||SBL1100/SBL1102|1
+7006|Biologics||SBL1100/SBL1102|0
+7007|Bacterial Pathogenesis||SBL1100/SBL1102|0
+7008|Epigenetics in Human Health and Disease||SBL1100/SBL1102|0
+7010|Chemical Biology||SBP1100/SBL1102|1
+7013|Introduction to Structural Biology||SBL1100/SBL1102|1
+7020|Genome and Healthcare||SBL1100/SBL1102|0
+7021|Techniques in Biomolecular Interactions||SBL1100/SBL1102|0
+7022|Stem Cells Biology||SBL1100/SBL1102|0
+7023|Principles of Neural Excitability and Communication||SBL1100/SBL1102/BBL1130/CML2033/CML2044/PYL1001/CHL1001/CHL1002/HSL5060/HSL5066|2
+7024|Decoding Protein Modifications in Biology||SBL1100/SBL1102|0
+7029|Emerging Trends in Tumor Biology||SBL1100/SBL1102|0
+7030|Modern Trends in Drug Development||(SBL1100/SBL1102)&(CML1001/CML1002)|0
+7032|Concepts in 3-Dimension Cell Culture||SBL1100/SBL1102|0
+7033|Introduction and Techniques: Immunometabolism||SBL1100/SBL1102|0
+7039|Artificial Organs and Regenerative Engineering||SBL1100/SBL1102|0
+7041|Immunotherapy||SBL1100/SBL1102|0
+#SBP
+1100|Experimental Biology for Engineers|002||0
+#SBV
+7050|Bioinspiration and Biomimetics|100||0
+8082|Biological Membranes|100|(SBL1100/SBL1102)&SBP1100|0
+8084|Elements of Neuroscience|100|SBL1100/SBL1102|0
+8085|Protein Aggregation and Disease|100|SBL1100/SBL1102|0
+8093|Cellular Differentiation and Therapy|100|SBL1100/SBL1102|0
+8094|Current Methods in Mammalian Genetics|100|SBL1100/SBL1102|0
+8096|Single Molecule Biophysics|100|SBL1100/SBL1102|1
+8098|Techniques in Mammalian Cell Culture|100|SBL1100/SBL1102|0
+8100|Nanomaterials in Biology|100|SBL1100/SBL1102|0
+#SIL
+7159|Cryptography and Cryptanalysis|||3
+7163|Introduction to Blockchains, Cryptocurrencies, and Smart Contracts|302||1
+7165|Network and System Security|302|COL2034 & COL2031|1
+7171|Mobile Security||COL2034|0
+7175|Biometric Security|||2
+7261|Introduction to Information and Communication Technologies for Development|302||0
+8001|Professional Ethics in Applied Computing|100||0
+8121|Special Topics in Cyber Security|||1
+8122|Special Topics in Cryptography and Cryptanalysis|||3
+8123|Special Topics in Artificial Intelligence for Cyber Security|||1
+8261|Special Topics in Information and Communication Technologies for Development and Sustainability|||1
+#SIV
+8064|Special Module on Media Processing & Communication|100||2
+8110|Special Module in Cyber Security|101||1
+8112|Special Module in Computer Forensics|101||0
+8251|Special Module on eGovernance|100||0
+#SPL
+3361|Information & Communication Technologies and Society|302||0
+7703|Research Methods for Public Policy|302||1
+7704|Introduction to Public Policy and STI|302||0
+7705|Public Institutions in India: Theory and Practice|302||1
+7706|Science, Technology, Innovation (STI) and Sustainable Development|302||0
+7707|Tools for Policy Analysis|302||1
+7708|Statistics for Public Policy|302||3
+7709|Principles of Economics for Public Policy|302||2
+7719|Public Interest Technologies|302||0
+7720|Energy and Infrastructure Finance: A Public Policy Lens|||2
+7723|Understanding Public Policy Making Through Case-Studies|||0
+7724|Electricity Sector Reforms in the Renewables Era|||2
+7725|Climate Change Adaptation: From Theory to Practice|||1
+7730|STI Policy and Agriculture|||0
+7740|Causal Inference and Impact Evaluation|302||3
+7750|Qualitative Research Methods|302||0
+7752|Techs and the City - An Urban Policy Perspective|||0
+7753|Urban Planning Practicum|204||0
+7754|Geographical Information Systems (GIS) for Public Policy|302||2
+7777|System Dynamics Modeling for Policy Analysis|302||2
+7792|Inclusive City and Accessibility Audit|102||0
+7793|Special Module on Public Policy in Management of Natural Resources|101||0
+7797|Scenario Design for Managing Uncertainty|101||1
+7888|Waste Management: Technology, Policy & Practice|||1
+8810|Selected Topics in Policy Studies|||0
+#SPV
+3399|Special Module in Policy Studies|100||0
+7799|Special Module in Policy Studies|100||0
+#BSL
+7005|Introduction to Quantum Communications and Cryptography|||3
+8000|Quantum Information Processing and Machine Learning|302||2
+#BSP
+7010|Communication and Signal Processing Technologies Laboratory|014|ELL1205|2
+#BSV
+7090|Ethical Considerations in Telecommunication Technologies and Management|100||0
+#CRL
+7001|Introduction to Data Science and Signal Processing|202||3
+7002|Architectures and Algorithms for DSSP Systems|204||2
+7003|Optimization for Data Science and Signal Processing||MTL1106/CRL7001|3
+7004|Sensor Array Signal Processing||ELL2205&MTL1106|3
+7005|Machine Learning for Data Science and Signal Processing|202||2
+7007|Human and Machine Speech Communication|||1
+7008|Sonar System Engineering|||2
+7009|Underwater Electronic Systems|||2
+7011|CAD of RF and Microwave Circuits|302||2
+7012|RF and Microwave Active Circuits|||2
+7013|Advanced Engineering Electromagnetics|||3
+7014|Introduction to Bioelectromagnetics|||2
+7015|Radiating Systems for RF Communication|||2
+7016|Microwave Filters for Wireless System Design|||2
+7022|RF and Microwave Solid State Devices|||1
+7024|RF and Microwave Measurements|||1
+7025|Technology of RF and Microwave Solid State Devices|||0
+7027|Introduction to Quantum Electronic Devices|||1
+7028|Low-Power CMOS Integrated Circuit Design|||1
+7029|Sensors and Transducers|||1
+7033|Selected Topics in RFDT-III|||0
+7034|Selected Topics in RFDT-IV|||0
+7051|Quantum Communications and Information Processing||MTL1106&ELL2205|2
+7052|Quantum Computations and Algorithms|202||2
+7071|Microelectronics Packaging and Integration|||0
+7525|Advanced Memory Technologies|||0
+#CRP
+7018|RF and Microwave Measurement Laboratory|106||1
+7023|Fabrication Techniques for RF and Microwave Devices|104||0
+#CRV
+7042|Special Module in Radio Frequency Design and Technology-I|100||0
+7043|Special Module in Radio Frequency Design and Technology-II|100||0
+7081|Professional Ethics|100||0
+#ASL
+7320|Mathematical and Computational Methods for Atmospheric and Oceanic Sciences|202||3
+7330|Physics of the Atmosphere|||2
+7340|Dynamics of the Atmosphere|||3
+7350|Atmospheric Chemistry and Air Pollution|||1
+7360|Science of Climate Change|||2
+7370|Physical and Dynamical Oceanography|||2
+7380|Numerical Modeling of the Atmosphere and Ocean|202||3
+7500|Boundary Layer Meteorology|||3
+7530|Atmospheric Aerosols|||2
+7540|Cloud Physics|||2
+7550|Remote Sensing of Atmosphere and Ocean|||2
+7570|Tropical Weather and Climate|||1
+7620|Air-Sea Interaction|||2
+7650|Impacts of Climate Change and Air Pollution on Human Health|||1
+7700|Deep Learning for Weather and Climate|202||2
+7980|Climate Science Communication|100||0
+8510|Special Topics in Climate|||1
+8540|Special Topics in Air Pollution Studies|||0
+#ASP
+7310|Data Analysis Methods for Atmospheric and Oceanic Sciences|104||2
+8200|Advanced Data Analysis for Weather and Climate|104||2
+#BML
+7070|Molecular Bioengineering for Human Health|||1
+7100|Industrial Biomaterial Technology|||1
+7110|Optical Coherence Tomography: From Technology to Applications|||2
+7140|Advanced Neuromechanics|302||2
+7150|Quantum Biotechnology|||2
+7200|Medical Imaging|||2
+7350|Biomedical Signal and Image Processing|202||3
+7380|Biomedical Data Analysis|||3
+7381|Deep Learning for Medical Image Analysis|202||3
+7400|Biomedical Instrumentation|||2
+7500|Point of Care Medical Diagnostic Devices|||1
+7600|Biomedical Ethics, Safety and Regulatory Affairs|200||0
+7700|Fundamentals of Biomechanics|||2
+7720|Biofabrication|202||1
+7730|Industrial Manufacturing for Healthcare|||1
+7800|Numerical Techniques in Biophysical Modeling|202||3
+7810|Orthopedic Biomechanics: Design and Prototyping|202||1
+8000|Research Techniques in Biomedical Engineering|||1
+8100|Tissue Engineering|||0
+8150|Selected Topics in Biomedical Engineering - I|200||0
+8200|Biomaterials|||0
+8500|Cancer: Diagnosis and Therapy|||0
+8600|Nanomedicine|||0
+8700|Mechanics of Biological Systems|||3
+8860|Fundamentals of Electrochemistry for Clinical Application|202||2
+8900|Micro-Nanodevices for Healthcare Technology|202|BML7030 BML7020|1
+#BMP
+7430|Basic Biomedical Laboratory|004||1
+7440|Advanced Biomaterials Laboratory|004||1
+7450|Advanced Laboratory in Bioelectronics & Biosensing|104||1
+7460|Biomechanics, Rehabilitation Engineering and Haptics Lab|104||1
+#BMV
+7010|Basic Electronics|100||1
+7020|Basic Engineering Mathematics for Biologists|100||3
+7030|Basic Biology and Physiology|100||0
+7050|Mechanics of Biomaterials|100||2
+7060|Chemistry for Human Health: Principles and Applications|100||1
+#OPL
+7014|Integrated Photonics|||2
+7100|Optics and Photonics for Engineers and Scientists|||2
+7120|Photonic Materials and Applications||PYL1001|2
+7130|Information Photonics|||3
+7160|Introduction to Quantum Photonics|||3
+7200|Photonic Metamaterials and Metasurfaces|||2
+7210|Open Quantum Systems|||3
+7711|Laser Science and Technology|||3
+7715|Nanophotonics|||2
+7718|Quantum Nonlinear Optics|||3
+7720|Artificial Intelligence for Photonics|||2
+7777|Statistical Methods for Science and Engineering|||3
+7778|Semiconductor Optoelectronic Devices|||2
+#OPP
+7010|Photonics Laboratory - 1|006||0
+7020|Photonics Laboratory - 2|006||0
+#OPV
+7930|Photonic Matrix Processors for Artificial Intelligence|100||1
+#RDL
+7025|Ecological Perspective of Growth and Development|||1
+7070|Technologies in Agriculture Value Chains: Linking Rural Development and Global Trade|||1
+7700|Biomass Production|||1
+7702|Traditional Artisanal Production in India|302||0
+7705|Rural Resources and Livelihoods|202||1
+7710|Rural India and Planning for Development|||0
+7722|Rural Energy Systems|||1
+7724|Rural Sanitation and Decentralized Wastewater Management|||1
+7727|Conservation and Recycling Practices in Rural Areas|||1
+7728|Rural Energy Assessment and Planning|||2
+7740|Technology for Utilization of Wasteland and Weeds|||1
+7760|Food Quality and Safety|||1
+7761|Value Chain in Agro-Food Processing|||1
+7771|Nanotechnology for Safe and Sustainable Agriculture|||2
+8735|Qualitative and Quantitative Approaches for Rural Development|||2
+#DSL
+7000|Professional Ethics in Instrumentation Technology|100||0
+7711|Sensors and Transducers|||1
+7712|Electronic Techniques for Signal Conditioning and Interfacing|||2
+7714|Instrument Design and Simulations|202||3
+7722|Precision Measurement Systems|||3
+7731|Optical Components and Basic Instruments|||2
+7733|Optical Materials and Optical Techniques in Instrumentation|202||1
+7734|Advanced Laser Technology and Laser Based Instrumentation|||2
+7742|Integrated Quantum Photonics|||2
+7750|Opto-Electronic Detectors and Image Sensors|||1
+7755|Sensing and Imaging Techniques|||2
+8811|Selected Topics in Instrumentation - I|||0
+8814|Selected Topics in Instrumentation - II|||0
+#DSP
+7703|Instrument Technology Laboratory I|006||1
+7704|Instrument Technology Laboratory II|006||1
+#TRL
+7100|Mathematical Methods in Road Safety|||3
+7101|Transportation Safety and Injury Prevention Principles|||2
+7200|Transport and Health|||2
+7201|Transport Planning for Sustainable Cities|202||2
+7202|Sustainable, Resilient and Just Transport|210||1
+7203|Transport Law & Policy|200||0
+7206|Traffic Simulation and Modelling: Theory and Applications|202||2
+7500|The City: A Multiple Perspective Construct|||0
+8054|Epidemiology Methods for Road Traffic Injuries||TRL7000|3
+8200|Special Topics in Transportation, Environment & Health|||0
+8201|Special Topics in Mobility & Safety|||1
+8202|Special Topics in Transportation Technology & Safety|||0
+8203|Special Topics in Inclusive Transportation|||0
+#TRP
+7001|Road Safety Audit Methods|002||0
+#TRV
+7002|Cost of Transportation Externalities|100||1
+#VEL
+7100|Human Values and Technology|||0
+7210|Introduction to Yoga and Neuroscience|202||1
+7381|Indian Classical Music: History, Appreciation, and Therapeutics|202||1
+#VEP
+7124|Sustainability Through Values|202||0
+#VEV
+7030|Special Module on Inner Development-1|0.5-0-1||0
+7031|Special Module on Inner Development-2|0.5-0-1||0
+7032|Special Module on Inner Development-3|0.5-0-1||0
+7033|Special Module on Leadership-1|100||0
+7034|Special Module on Leadership-2|100||0
+7035|Special Module on Sustainability-1|100||0
+7036|Special Module on Sustainability-2|100||0
+7037|Special Module on Civilization - 1|100||0
+7038|Special Module on Civilization - 2|100||0
+7039|Special Module on Professional Ethics -1|100||0
+7040|Special Module on Professional Ethics-2|100||0
+7380|Introduction to Vocal Classical Music|002||0
+#CTL
+7003|Introduction to Electric Vehicles|||1
+7005|Engineering of Electric Vehicles|||1
+7007|Batteries for Electric Vehicles: Multidisciplinary Perspectives|||2
+7008|Design and Control of EV Powertrain|202|ELL2501, CTL7003|2
+7010|Ethical Research Writing in Automotive Engineering|102||0
+7011|Embedded Systems for Automotive Sector|||1
+7013|Connected and Autonomous Vehicles|||1
+7027|Materials for Electric Vehicle Applications|||1
+7029|Reliability and Accelerated Life Testing|||2
+7031|Noise and Condition Monitoring|||1
+7032|Vehicle Propulsion and Transmissions|||2
+7035|Computer Aided Analysis for Automotive Electronics|||2
+7036|Design of Motors for Automotive Application|202||2
+7041|Advanced Motors for Electric Mobility|302|ELL2500|2
+7045|Fundamentals of EV Charger Design|||1
+7047|High Power Conversion for Electric Vehicles||ELL2501, CTL7003|2
+7050|Applied Machine Learning for EV Diagnostics and Prognostics|||2
+7053|Fundamentals of EV Electronics||ELL2501, ELL3305|1
+7057|Vehicular Networking and V2X Communications|||2
+#CTP
+7002|Electric Vehicle Laboratory 01|104||1
+7006|EV Electrical System Lab.|104||1
+7010|EV Mechanical Systems Lab|104||1
+#CTV
+8001|Special Topics in EV Electrical Systems|100||0
+8004|Special Topics in Connected Automated Vehicles & Sensors|100||0
+#JCP
+7181|Advanced Data Structure and Algorithms Lab|004||2
+#JOL
+7093|Selected Topics - 1|||0
+#JOP
+7091|Fiber Optics Lab/Optical Communication Lab|006||1
+7092|Fiber Optics Lab/Optical Communication Lab|006||1
+#JRL
+7000|Robotics Laboratory|102||1
+7030|Robot Kinematics and Dynamics|302||3|MEL7211
+7680|Computer Vision for Robotics|302||2|COL7680 ELL7293
+#JVL
+7000|Research Communication|100||0

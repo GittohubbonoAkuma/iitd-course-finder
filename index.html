@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>IITD course finder</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Find IIT Delhi courses by credits, hours and L-T-P, ranked by estimated difficulty, and plan your CGPA.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#e7e4df" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#171513" media="(prefers-color-scheme:dark)">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Courses">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#23201d);--ink:light-dark(#14110f,#f3efe9);--soft:light-dark(#5d564f,#b3aaa0);--line:light-dark(#cdc7bf,#3d3833);--acc:light-dark(#b93017,#ff7d62);--on:light-dark(#fff,#171513)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+main,header{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:24px 0 16px;letter-spacing:-.02em}h2{font-size:22px;line-height:1.2;margin:0 0 12px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+input:not([type=checkbox],[type=range]),select,textarea{width:100%;min-height:44px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label{display:block;font-size:14px;font-weight:500}label>input,label>select,label>textarea{margin-top:4px;font-weight:400;font-size:16px}
+[hidden]{display:none!important}.note{color:var(--soft);font-size:14px;margin:8px 0}
+.tabs{display:flex;gap:24px;border-bottom:3px solid var(--ink)}.tabs button{background:none;border:0;padding:10px 0;min-height:44px;font-weight:700;color:var(--soft);font-size:17px}.tabs [aria-selected=true]{color:var(--ink);box-shadow:inset 0 -5px var(--acc)}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--ink);background:none;border-radius:6px;font-weight:700}.btn.main{background:var(--ink);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><h1>IITD course finder</h1>
+<div class="tabs" role="tablist"><button role="tab" id="t-find" aria-selected="true">Find courses</button><button role="tab" id="t-star" aria-selected="false">Shortlist</button><button role="tab" id="t-cg" aria-selected="false">CGPA</button></div><p id="inst" hidden><button class="btn" id="ib">Install app</button></p></header>
+<style>
+#find{display:grid;gap:24px;padding-block:20px 60px}
+@media(min-width:960px){#find{grid-template-columns:330px minmax(0,1fr);align-items:start}}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stackd{display:grid;gap:12px}
+.seg{border:0;padding:0;margin:0}.seg legend{font-size:14px;font-weight:500;padding:0 0 4px}.seg div{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative;font-size:15px}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid var(--line);background:var(--panel);border-radius:6px}.seg :checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}.seg :focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:400}.chk input{width:20px;height:20px;margin:0;accent-color:var(--acc);flex:none}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}summary::before{content:"+";font-size:22px;color:var(--acc);width:16px}details[open]>summary::before{content:"\2212"}
+#find details{border-top:1px solid var(--line)}.rng{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:10px;min-height:44px}.rng input{accent-color:var(--acc);width:100%;margin:0;height:32px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 16px;border-bottom:3px solid var(--ink);padding-bottom:10px}.top h2{margin:0;font-size:26px}.top select{width:auto}
+#list{list-style:none;margin:0;padding:0}#list li{border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:42px minmax(0,1fr) 84px 44px;align-items:center;gap:4px 8px;padding:10px 0}
+.rk{font-size:20px;font-weight:800;color:var(--soft)}.open{background:none;border:0;text-align:start;padding:0;min-height:44px}.open b{display:block;line-height:1.25}.open small{color:var(--soft);font-size:14px}
+.df b{font-size:20px}.df small{font-size:13px;color:var(--soft)}.bar{height:8px;background:var(--line);margin-top:2px}.bar i{display:block;height:100%;background:var(--acc)}
+.star{border:0;background:none;width:44px;height:44px;font-size:24px;line-height:1;color:var(--soft)}.star[aria-pressed=true]{color:var(--acc)}
+.det{padding:0 0 16px 50px;font-size:15px}.det p{margin:4px 0}.parts{display:grid;gap:4px;max-width:440px;margin:10px 0}.parts div{display:grid;grid-template-columns:104px 1fr 78px;gap:8px;align-items:center;font-size:14px}.parts .bar{margin:0}
+@media(max-width:480px){.row{grid-template-columns:32px minmax(0,1fr) 66px 40px}.det{padding-left:0}}
+#more{margin-top:16px}#ft{display:none}
+@media(max-width:959px){#ft{display:block}#fl:not(.on){display:none!important}#find{gap:14px;padding-top:14px}.star-on #f{display:none}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}header{padding-top:env(safe-area-inset-top)}h1{font-size:28px;margin:16px 0 4px}
+.tabs{position:fixed;z-index:5;inset:auto 0 0;gap:0;background:var(--panel);border:0;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}.tabs button{flex:1;min-height:60px;font-size:15px}.tabs [aria-selected=true]{box-shadow:inset 0 4px var(--acc)}}
+@media(min-width:960px){.star-on#find{grid-template-columns:minmax(0,1fr)}.star-on #f{display:none}}
+</style>
+<main id="find" role="tabpanel" aria-labelledby="t-find">
+<form class="stackd" id="f">
+<label>Search by name or codes<input id="q" type="search" placeholder="e.g. psychology, or COL1000, MTL1001" autocomplete="off"></label>
+<button type="button" class="btn" id="ft" aria-expanded="false" aria-controls="fl">Filters</button>
+<div class="stackd" id="fl">
+<div class="g2"><label>Credits<input id="cr" placeholder="any, 3, or 3-4" autocomplete="off"></label><label>L-T-P<input id="ltp" placeholder="3-0-0 or 3-x-0" autocomplete="off"></label></div>
+<div class="g2"><label>Hours per week<input id="hr" placeholder="any, 5, or 3-6" autocomplete="off"></label><label>Count hours as<select id="hrt"><option value="c">Class only</option><option value="t">Class and self-study</option></select></label></div>
+<div class="g2"><fieldset class="seg"><legend>Labs</legend><div id="s-lab"></div></fieldset><fieldset class="seg"><legend>Tutorials</legend><div id="s-tut"></div></fieldset></div>
+<label>Your programme<select id="prog"><option value="">Choose to sort OC from non-OC</option></select></label>
+<fieldset class="seg"><legend>Counts as</legend><div id="s-cat"></div></fieldset><p class="note" id="catnote" hidden></p>
+<label>Department<select id="dep"><option value="">All departments</option></select></label>
+<details><summary>What you can register for</summary><div class="stackd">
+<label>Credits earned so far<input id="ec" inputmode="numeric" placeholder="e.g. 62"></label>
+<label>Courses already done<textarea id="done" rows="2" placeholder="COL1000, MTL1001, MTL1002"></textarea></label>
+<label class="chk"><input type="checkbox" id="elig" checked>Hide levels closed to me</label>
+<label class="chk"><input type="checkbox" id="preok">Only where I have the prerequisites</label>
+<label class="chk"><input type="checkbox" id="proj">Include projects and seminars</label>
+<p class="note">7000 level needs 75 earned credits and 8000 level needs 100. The 5000 and 6000 levels are left out because they are normally closed to UG students. Courses that overlap with ones you have done are hidden.</p></div></details>
+<details><summary>What feels hard to you</summary><p class="note">Raise a slider to make it count more in the estimate.</p><div id="w"></div></details>
+<details><summary>Use real grade averages</summary><div class="stackd"><label>One course per line: code, average grade point<textarea id="gr" rows="5" placeholder="COL1000 7.4&#10;HSL2100 8.9"></textarea></label><p class="note" id="grn">Courses listed here are ranked on the real average, not the estimate.</p></div></details>
+<button type="button" class="btn" id="reset">Clear filters</button>
+</div></form>
+<section aria-live="polite"><div class="top"><h2 id="count">Loading courses</h2><select id="sort" aria-label="Order"><option value="e">Easiest first</option><option value="h">Hardest first</option></select></div>
+<p class="note">Difficulty runs from 0 to 100. It is estimated from weekly hours, level, prerequisites and maths content. It does not know the professor or how leniently a course is graded. Courses come from IIT Delhi's curriculum site for 2025 onwards, which doesn't say what is running this semester. Courses with no details published there yet are missing.</p>
+<ol id="list"></ol><button class="btn" id="more" hidden>Show 40 more</button></section>
+</main>
+<style>
+#cg{padding-block:20px 60px;display:grid;gap:28px}@media(min-width:800px){#cg{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}}
+.res{background:var(--ink);color:var(--bg);padding:24px;border-radius:6px}.res p{margin:0}.res strong{display:block;font-size:clamp(72px,17vw,132px);line-height:1;letter-spacing:-.04em;margin:4px 0 10px}
+.sem{display:grid;grid-template-columns:64px 1fr 1fr;gap:10px;align-items:end;padding:8px 0;border-bottom:1px solid var(--line)}.sem b{padding-bottom:10px}
+.wi{display:grid;grid-template-columns:52px 1fr 52px;gap:10px;align-items:center;padding:6px 0}.wi .bar{height:16px;margin:0}.wi b:last-child{text-align:end}.wi.hit{color:var(--acc);font-weight:700}
+</style>
+<main id="cg" role="tabpanel" aria-labelledby="t-cg" hidden>
+<div class="stackd"><fieldset class="seg"><legend>What do you want to know?</legend><div id="s-mode"></div></fieldset><div class="g2"><label>Current CGPA<input id="g0" inputmode="decimal" value="7.5"></label><label>Graded credits so far<input id="c0" inputmode="decimal" value="60"></label><label id="l-gt">Target CGPA<input id="gt" inputmode="decimal" value="8"></label><label id="l-av" hidden>Average SGPA<input id="av" inputmode="decimal" value="8.5"></label><label>Semesters to plan<input id="ns" type="number" min="1" max="10" value="3"></label></div>
+<label>Credits per semester<input id="cps" inputmode="decimal" value="20"></label>
+<div><p class="note">Change a semester's credits, or fill in an SGPA you already expect for one semester, and the rest adjusts around it.</p><div id="sems"></div></div>
+<p class="note">Numbers above are an example until you change them. Leave out non-graded and audit credits, since they don't count. Predictions assume you pass everything.</p></div>
+<div class="stackd"><div class="res" aria-live="polite"><p id="r1"></p><strong id="r2"></strong><p id="r3"></p></div>
+<h2 id="wh" style="margin-top:12px">Where each average SGPA leaves you</h2><div id="wi"></div></div>
+</main>
+<script>{
+let P={},view="find";
+const D={AI:'AI (ScAI)',AM:'Applied Mechanics',AS:'Atmospheric Sciences',BB:'Biochemical Engineering',BM:'Biomedical Engineering',BS:'Telecommunication',CH:'Chemical Engineering',CM:'Chemistry',CO:'Computer Science',CR:'Applied Research in Electronics',CT:'Automotive Research and Tribology',CV:'Civil Engineering',DD:'Design',DS:'Sensors and Instrumentation',EL:'Electrical Engineering',ES:'Energy Science',HS:'Humanities and Social Sciences',ME:'Mechanical Engineering',ML:'Materials Science',MS:'Management',MT:'Mathematics',OP:'Optics and Photonics',PY:'Physics',RD:'Rural Development',SB:'Biological Sciences',SI:'Information Technology',SP:'Public Policy',TR:'Transportation',TX:'Textile and Fibre',VE:'Value Education'};
+const IC='CMP1000 MTL1001 MTL1002 PYP1000 SBP1100'.split(' '),BG='CML1001 CML1002 PYL1001 PYL1002 PYL1003 SBL1100 SBL1102 AIL2001 AML1000 COL1101 CVL2001 ELL1000 ELL1205 ELL1401 MEL1140 MLL1001 MTL2006 MTL2008'.split(' ');
+const W=[['h','Weekly hours',3],['v','Course level',2],['r','Prerequisites',2],['m','Maths content',3]],WD=['Ignore','Low','Medium','High','Very high'];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),codes=s=>(s.toUpperCase().match(/\b[A-Z]{3}\d{4}\b/g)||[]),KEY='iitd-cf2';
+let C=[],by={},stars=new Set,shown=40,open=null,semv=[];
+const seg=(id,n,o)=>$(id).innerHTML=o.map(([v,t],i)=>`<label><input type="radio" name="${n}" id="${n}-${v}" value="${v}" ${i?'':'checked'}><span>${t}</span></label>`).join('');
+seg('s-mode','mode',[['need','SGPA I need'],['pred','CGPA I will get']]);seg('s-lab','lab',[['a','Any'],['y','Yes'],['n','No']]);seg('s-tut','tut',[['a','Any'],['y','Yes'],['n','No']]);seg('s-cat','cat',[['a','All'],['OC','OC'],['N','Non-OC'],['DE','Dept elective'],['CR','Core'],['HU','Humanities'],['BG','BS/GE elective']]);
+const rad=n=>document.querySelector(`[name=${n}]:checked`).value;
+$('w').innerHTML=W.map(([k,n,d])=>`<label class="rng" for="w-${k}"><span>${n}</span><input type="range" id="w-${k}" min="0" max="4" value="${d}"></label>`).join('');
+const hours=c=>{const x=+c.c[3]>=7?3:1.5;return c.l+c.t+c.p+x*(c.l+c.t)+c.p/2};
+const lvl={1:.1,2:.3,3:.5,4:.6,5:.7,6:.7,7:.8,8:1};
+const parts=c=>({h:Math.max(0,Math.min(1,(hours(c)-2)/15)),v:lvl[c.c[3]]??.5,r:Math.min(1,c.d/3),m:c.m});
+let gr={};const readG=()=>{gr={};let bad=0;for(const s of $('gr').value.split('\n')){if(!s.trim())continue;const m=s.toUpperCase().match(/([A-Z]{3}\d{4})\D+(\d+(?:\.\d+)?)/);m&&by[m[1]]&&+m[2]<=10?gr[m[1]]=+m[2]:bad++}const n=Object.keys(gr).length;$('grn').textContent=n||bad?`${n} course${n==1?'':'s'} ranked on real averages.`+(bad?` ${bad} line${bad==1?'':'s'} not understood.`:''):'Courses listed here are ranked on the real average, not the estimate.'};
+const score=c=>{if(c.c in gr)return Math.max(0,Math.min(100,Math.round((10-gr[c.c])*20)));const p=parts(c);let a=0,b=0;for(const[k]of W){const w=+$('w-'+k).value;a+=w*p[k];b+=w}return Math.round(100*(b?a/b:0))};
+const cat=(c,p)=>IC.includes(c.c)||p.core.has(c.c)?'CR':p.de.has(c.c)?'DE':/^HSL[1-4]/.test(c.c)?'HU':BG.includes(c.c)?'BG':'OC';
+const CN={CR:'Core',DE:'Dept elective',HU:'Humanities',OC:'Open category',BG:'BS/GE elective'};
+const ev=(t,dn)=>!t||(typeof t=='string'?dn.has(t):t[0]=='/'?t.slice(1).some(x=>ev(x,dn)):t.slice(1).every(x=>ev(x,dn)));
+const preok=(c,dn)=>ev(c.e,dn);
+const cls=c=>c.l+c.t+c.p,h1=x=>String(+x.toFixed(2));
+function run(){
+ const q=$('q').value.trim(),qc=codes(q),ql=q.toLowerCase().split(/\s+/).filter(Boolean),p=P[$('prog').value],PS=p&&{core:new Set(p.core),de:new Set(p.de)},ct=rad('cat'),lab=rad('lab'),tut=rad('tut'),dep=$('dep').value,ecs=$('ec').value.trim(),ec=ecs===''?1e9:+ecs||0,dn=new Set(codes($('done').value)),so=view=='star'?'s':$('sort').value;
+ const hn=($('hr').value.match(/\d+(\.\d+)?/g)||[]).map(Number),hlo=hn[0],hhi=hn[1]??hlo,hf=$('hrt').value=='t'?hours:cls;
+ const nums=($('cr').value.match(/\d+(\.\d+)?/g)||[]).map(Number),lo=nums[0],hi=nums[1]??lo;
+ const lt=$('ltp').value.toLowerCase().match(/\d+(?:\.\d+)?|[x*]/g)||[];const L=lt.length==1&&/^\d{3}$/.test(lt[0])?[...lt[0]]:lt;
+ $('catnote').hidden=!!p||ct=='a';$('catnote').textContent='Choose your programme first. OC depends on which courses are core for you.';
+ let r=C.filter(c=>{
+  if(so=='s')return stars.has(c.c);
+  if(qc.length){if(!qc.includes(c.c))return false}else if(!ql.every(w=>(c.c+' '+c.n).toLowerCase().includes(w)))return false;
+  if(lo!=null&&(c.k<lo||c.k>hi))return false;
+  if(hlo!=null){const v=hf(c);if(hn.length==1&&hf==hours?Math.abs(v-hlo)>.5:v<hlo||v>hhi)return false}
+  if(L.length&&![c.l,c.t,c.p].every((v,i)=>L[i]==null||/[x*]/.test(L[i])||+L[i]==v))return false;
+  if(lab!='a'&&(c.p>0)!=(lab=='y')||tut!='a'&&(c.t>0)!=(tut=='y'))return false;
+  if(dep&&(D[c.c.slice(0,2)]||'Joint programmes')!=dep)return false;
+  if(PS&&ct!='a'){const k=cat(c,PS);if(ct=='N'?k=='OC':k!=ct)return false}
+  if(qc.length)return true;
+  if(!$('proj').checked&&!/[LPV]/.test(c.c[2]))return false;
+  const v=+c.c[3];if($('elig').checked&&(v==7&&ec<75||v==8&&ec<100))return false;
+  if(dn.has(c.c)||(c.o||[]).some(x=>dn.has(x))||[...dn].some(x=>(by[x]?.o||[]).includes(c.c)))return false;
+  if($('preok').checked&&!preok(c,dn,ec))return false;return true}).map(c=>({c,s:score(c)}));
+ r.sort((a,b)=>(so=='h'?b.s-a.s:a.s-b.s)||hours(a.c)-hours(b.c)||(a.c.c<b.c.c?-1:1));
+ const tot=r.reduce((a,x)=>a+x.c.k,0);
+ $('count').textContent=so=='s'?`${r.length} shortlisted, ${+tot.toFixed(2)} credits`:`${r.length.toLocaleString('en-IN')} course${r.length==1?'':'s'}`;
+ $('list').innerHTML=r.slice(0,shown).map((x,i)=>{const c=x.c,o=open==c.c,real=c.c in gr,pt=parts(c),k=PS&&cat(c,PS);
+ return`<li><div class="row"><span class="rk">${i+1}</span><button class="open" data-o="${c.c}" aria-expanded="${o}"><b>${c.c} ${esc(c.n)}</b><small>${c.k} credit${c.k==1?'':'s'}, ${c.l}-${c.t}-${c.p}, ${h1(cls(c))} h class (${h1(hours(c))} h with study)${k?', '+CN[k].replace(/^[COHD]/,x=>x.toLowerCase()):''}</small></button><div class="df"><b>${x.s}</b> <small>${real?'real':'est.'}</small><div class="bar"><i style="width:${x.s}%"></i></div></div><button class="star" data-s="${c.c}" aria-pressed="${stars.has(c.c)}" aria-label="Shortlist ${c.c}">${stars.has(c.c)?'★':'☆'}</button></div>${o?`<div class="det">${real?`<p>Real average grade point: <b>${gr[c.c]}</b></p>`:`<div class="parts">${W.map(([w,n])=>`<div><span>${n}</span><div class="bar"><i style="width:${pt[w]*100}%"></i></div><span>${w=='h'?hours(c).toFixed(1).replace('.0','')+' h':w=='v'?c.c[3]+'000':w=='r'?(c.d?c.d+' deep':'none'):c.g?'unknown':c.m<.2?'low':c.m<.55?'some':'heavy'}</span></div>`).join('')}</div>`}<p>${D[c.c.slice(0,2)]||'Joint programmes'}</p><p>Prerequisites: ${c.q?esc(c.q).replace(/\s*(&amp;|&#38;)\s*/g,' and ').replace(/\//g,' or '):'none listed'}</p>${c.o?`<p>Overlaps with ${c.o.join(', ')}. You can't earn credits for both.</p>`:''}${c.g&&!real?'<p>The syllabus is open for this one, so its maths score is the department average.</p>':''}</div>`:''}</li>`}).join('')||`<li><p>${so=='s'?'Nothing shortlisted yet. Tap the star beside a course to add it.':'No course matches all of these. Try clearing credits, hours or L-T-P first.'}${/\b[A-Z]{3}\d{3}\b/i.test(q)?' Codes have four digits now, for example COL1000.':''}</p></li>`;
+ $('more').hidden=r.length<=shown}
+const num=i=>{const v=parseFloat($(i).value.replace(',','.'));return isFinite(v)?v:NaN},f2=x=>(Math.round(x*100)/100).toFixed(2);
+function sems(){const n=Math.max(1,Math.min(10,+$('ns').value||1));while(semv.length<n)semv.push({c:'',g:''});
+ $('sems').innerHTML=semv.slice(0,n).map((s,i)=>`<div class="sem"><b>Sem ${i+1}</b><label>Credits<input id="sc${i}" data-i="${i}" data-k="c" inputmode="decimal" value="${esc(s.c)}" placeholder="${esc($('cps').value)}"></label><label>Expected SGPA<input id="sg${i}" data-i="${i}" data-k="g" inputmode="decimal" value="${esc(s.g)}" placeholder="${rad('mode')=='pred'?esc($('av').value):'work out'}"></label></div>`).join('');calc()}
+function need(g0,c0,gt,S){let fix=0,fc=0,fr=0;for(const s of S)isNaN(s.g)?fr+=s.c:(fix+=s.g*s.c,fc+=s.c);const T=c0+fc+fr;return{req:(gt*T-g0*c0-fix)/fr,fr,T,base:g0*c0+fix,max:(g0*c0+fix+10*fr)/T}}
+function calc(){const pm=rad('mode')=='pred';$('l-gt').hidden=pm;$('l-av').hidden=!pm;$('wh').textContent=pm?'Your CGPA after each semester':'Where each average SGPA leaves you';const n=Math.max(1,Math.min(10,+$('ns').value||1)),d=num('cps'),S=semv.slice(0,n).map(s=>({c:s.c===''?d:parseFloat(s.c),g:s.g===''?NaN:parseFloat(s.g)})),g0=num('g0'),c0=num('c0'),gt=num('gt');
+ const set=(a,b,c)=>{$('r1').textContent=a;$('r2').textContent=b;$('r3').textContent=c};
+ const av=num('av'),aim=pm?av:gt;
+ if([g0,c0,aim,...S.map(s=>s.c)].some(x=>isNaN(x)||x<0)||g0>10||aim>10||S.some(s=>s.g>10||s.g<0)){set('Check the numbers','?','Grade points go from 0 to 10, and credits need to be filled in.');$('wi').innerHTML='';return}
+ if(pm){let p=g0*c0,t=c0;const R=S.map(s=>{const g=isNaN(s.g)?av:s.g;p+=g*s.c;t+=s.c;return{g,c:s.c,e:t?p/t:0}}),e=R.at(-1).e,df=Math.round(e*100)/100-g0;
+  set('Predicted CGPA',f2(e),`After ${n} semester${n==1?'':'s'} and ${h1(t)} credits. ${Math.abs(df)<.005?'No change from now.':`That is ${df>0?'up':'down'} ${f2(Math.abs(df))} from ${f2(g0)}.`}`);
+  $('wi').innerHTML=[{e:g0,now:1},...R].map((x,i)=>`<div class="wi ${i==n?'hit':''}"><b>${x.now?'Now':'Sem '+i}</b><div class="bar"><i style="width:${x.e*10}%"></i></div><b>${f2(x.e)}</b></div>`).join('');return}
+ const r=need(g0,c0,gt,S);
+ if(!(r.fr>0)){const e=r.T?r.base/r.T:0;set('With those SGPAs you finish on',f2(e),e>=gt-1e-9?`That meets your target of ${f2(gt)}.`:`That is ${f2(gt-e)} short of ${f2(gt)}.`);$('wi').innerHTML='';return}
+ const u=Math.ceil(r.req*100-1e-6)/100,sm=S.filter(s=>isNaN(s.g)).length;
+ if(r.req>10+1e-9)set('Not reachable in this time',f2(u),`You would need more than 10. Straight 10s would take you to ${f2(Math.floor(r.max*100)/100)}. More credits or semesters would help.`);
+ else if(r.req<=0)set('Average SGPA needed','0','You stay above the target whatever happens, as long as you pass.');
+ else set('Average SGPA needed',f2(u),`Across ${+r.fr.toFixed(2)} credits in ${sm} semester${sm==1?'':'s'}, to reach ${f2(gt)} by ${+r.T.toFixed(2)} credits.`);
+ $('wi').innerHTML=[6,6.5,7,7.5,8,8.5,9,9.5,10].map(s=>{const e=(r.base+s*r.fr)/r.T;return`<div class="wi ${e>=gt-1e-9?'hit':''}"><b>${s.toFixed(1)}</b><div class="bar"><i style="width:${e*10}%"></i></div><b>${f2(e)}</b></div>`}).join('')+`<p class="note">SGPA on the left, final CGPA on the right. Coloured rows reach your target.</p>`}
+const F=['q','cr','ltp','hr','hrt','av','prog','dep','ec','done','elig','preok','proj','gr','sort','g0','c0','gt','ns','cps',...W.map(w=>'w-'+w[0])];
+const state=()=>({f:Object.fromEntries(F.map(i=>[i,$(i).type=='checkbox'?$(i).checked:$(i).value])),r:{mode:rad('mode'),lab:rad('lab'),tut:rad('tut'),cat:rad('cat')},stars:[...stars],semv,tab:view});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state()))}catch{}try{window.claude?.hot?.snapshot(state)}catch{}};
+const load=s=>{if(!s?.f)return;for(const i of F)if(i in s.f)$(i).type=='checkbox'?$(i).checked=s.f[i]:$(i).value=s.f[i];for(const n in s.r||{}){const e=$(n+'-'+s.r[n]);if(e)e.checked=true}stars=new Set(s.stars||[]);semv=s.semv||[];tab(s.tab||'find')};
+function tab(t){view=t;$('find').hidden=t=='cg';$('cg').hidden=t!='cg';$('find').classList.toggle('star-on',t=='star');$('sort').hidden=t=='star';for(const x of['find','star','cg'])$('t-'+x).setAttribute('aria-selected',x==t);if(C.length&&t!='cg')run()}
+for(const x of['find','star','cg'])$('t-'+x).onclick=()=>{shown=40;tab(x);scrollTo(0,0);save()};
+$('ft').onclick=()=>$('ft').setAttribute('aria-expanded',$('fl').classList.toggle('on'));
+$('f').onsubmit=e=>e.preventDefault();
+$('f').oninput=()=>{shown=40;readG();run();save()};$('sort').onchange=()=>{shown=40;run();save()};$('more').onclick=()=>{shown+=40;run()};
+$('reset').onclick=()=>{for(const i of['q','cr','ltp','hr','dep'])$(i).value='';for(const n of['lab','tut','cat'])$(n+'-a').checked=true;shown=40;run();save()};
+$('list').onclick=e=>{const o=e.target.closest('[data-o]'),s=e.target.closest('[data-s]');if(o){const k=o.dataset.o;open=open==k?null:k;run();document.querySelector(`[data-o="${k}"]`)?.focus({preventScroll:true})}if(s){const k=s.dataset.s;stars.has(k)?stars.delete(k):stars.add(k);run();save();document.querySelector(`[data-s="${k}"]`)?.focus({preventScroll:true})}};
+$('cg').oninput=e=>{const x=e.target;if(x.dataset.i){semv[x.dataset.i][x.dataset.k]=x.value.trim();calc()}else x.name=='mode'||['ns','cps','av'].includes(x.id)?sems():calc();save()};
+const boot=async h=>{const DN=[...new Set(Object.values(D)),'Joint programmes'].sort();$('dep').insertAdjacentHTML('beforeend',DN.map(x=>`<option>${x}</option>`).join(''));
+ try{P=await(await fetch('programmes.json')).json();$('prog').insertAdjacentHTML('beforeend',Object.entries(P).map(([k,p])=>`<option value="${k}">${k} ${esc(p.n)}</option>`).join(''))}catch{}
+ let s=h;if(!s?.f)try{s=JSON.parse(localStorage.getItem(KEY));if(!s){const o=JSON.parse(localStorage.getItem('iitd-cf1'));if(o?.f)s={f:Object.fromEntries(['g0','c0','gt','ns','cps','ec'].filter(k=>k in o.f).map(k=>[k,o.f[k]])),semv:o.semv,tab:o.tab}}}catch{}load(s);sems();
+ try{const r=await fetch('courses.json');C=await r.json();by=Object.fromEntries(C.map(c=>[c.c,c]));readG();run()}catch{$('count').textContent='Courses did not load. Reload the page to try again.'}};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+try{navigator.serviceWorker?.register('sw.js').catch(()=>{})}catch{}
+let ask;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;$('inst').hidden=false});
+$('ib').onclick=async()=>{if(!ask)return;ask.prompt();await ask.userChoice;ask=null;$('inst').hidden=true};addEventListener('appinstalled',()=>$('inst').hidden=true);
+}</script></body></html>
