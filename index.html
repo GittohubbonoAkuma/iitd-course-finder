@@ -41,6 +41,11 @@ summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:
 .star{border:0;background:none;width:44px;height:44px;font-size:24px;line-height:1;color:var(--soft)}.star[aria-pressed=true]{color:var(--acc)}
 .det{padding:0 0 16px 50px;font-size:15px}.det p{margin:4px 0}.parts{display:grid;gap:4px;max-width:440px;margin:10px 0}.parts div{display:grid;grid-template-columns:104px 1fr 78px;gap:8px;align-items:center;font-size:14px}.parts .bar{margin:0}
 @media(max-width:480px){.row{grid-template-columns:32px minmax(0,1fr) 66px 40px}.det{padding-left:0}}
+.hrs legend{font-size:15px}.hrs output{font-weight:800}
+.seg .dual{position:relative;display:block;height:44px;--a:0%;--b:100%}.dual::before{content:"";position:absolute;inset:19px 0;border-radius:3px;background:linear-gradient(to right,var(--line) var(--a),var(--acc) var(--a) var(--b),var(--line) var(--b))}
+.seg .dual input{appearance:none;-webkit-appearance:none;opacity:1;background:none;pointer-events:none;height:44px;outline-offset:-4px}
+.dual input::-webkit-slider-runnable-track{background:none}.dual input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:30px;height:30px;border-radius:50%;background:var(--ink);border:3px solid var(--panel);cursor:grab}
+.dual input::-moz-range-track{background:none}.dual input::-moz-range-thumb{pointer-events:auto;box-sizing:border-box;width:30px;height:30px;border-radius:50%;background:var(--ink);border:3px solid var(--panel);cursor:grab}
 #more{margin-top:16px}#ft{display:none}
 @media(max-width:959px){#ft{display:block}#fl:not(.on){display:none!important}#find{gap:14px;padding-top:14px}.star-on #f{display:none}
 body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}header{padding-top:env(safe-area-inset-top)}h1{font-size:28px;margin:16px 0 4px}
@@ -53,7 +58,8 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}header{padding-top:
 <button type="button" class="btn" id="ft" aria-expanded="false" aria-controls="fl">Filters</button>
 <div class="stackd" id="fl">
 <div class="g2"><label>Credits<input id="cr" placeholder="any, 3, or 3-4" autocomplete="off"></label><label>L-T-P<input id="ltp" placeholder="3-0-0 or 3-x-0" autocomplete="off"></label></div>
-<div class="g2"><label>Hours per week<input id="hr" placeholder="any, 5, or 3-6" autocomplete="off"></label><label>Count hours as<select id="hrt"><option value="c">Class only</option><option value="t">Class and self-study</option></select></label></div>
+<fieldset class="seg hrs"><legend>Hours per week: <output id="hl" for="ha hb">any</output></legend><div class="dual" id="hd"><input type="range" id="ha" min="0" max="8" value="0" aria-label="Fewest hours per week"><input type="range" id="hb" min="0" max="8" value="8" aria-label="Most hours per week"></div></fieldset>
+<div><label>Count hours as<select id="hrt"><option value="c">Class only</option><option value="t">Class and self-study</option></select></label></div>
 <div class="g2"><fieldset class="seg"><legend>Labs</legend><div id="s-lab"></div></fieldset><fieldset class="seg"><legend>Tutorials</legend><div id="s-tut"></div></fieldset></div>
 <label>Your programme<select id="prog"><option value="">Choose to sort OC from non-OC</option></select></label>
 <fieldset class="seg"><legend>Counts as</legend><div id="s-cat"></div></fieldset><p class="note" id="catnote" hidden></p>
@@ -108,9 +114,14 @@ const CN={CR:'Core',DE:'Dept elective',HU:'Humanities',OC:'Open category',BG:'BS
 const ev=(t,dn)=>!t||(typeof t=='string'?dn.has(t):t[0]=='/'?t.slice(1).some(x=>ev(x,dn)):t.slice(1).every(x=>ev(x,dn)));
 const preok=(c,dn)=>ev(c.e,dn);
 const cls=c=>c.l+c.t+c.p,h1=x=>String(+x.toFixed(2));
+function hs(who){const A=$('ha'),B=$('hb'),top=B.value==B.max,M=$('hrt').value=='t'?18:8;A.max=B.max=M;if(top)B.value=M;
+ if(+A.value>+B.value)who=='hb'?A.value=B.value:B.value=A.value;
+ const a=+A.value,b=+B.value,pc=v=>`calc(15px + (100% - 30px) * ${v/M})`;$('hd').style.setProperty('--a',pc(a));$('hd').style.setProperty('--b',pc(b));
+ A.style.zIndex=a>M/2?2:1;B.style.zIndex=a>M/2?1:2;
+ $('hl').textContent=b==M?(a?`${a} or more`:'any'):a==b?`${a}`:a?`${a} to ${b}`:`up to ${b}`}
 function run(){
  const q=$('q').value.trim(),qc=codes(q),ql=q.toLowerCase().split(/\s+/).filter(Boolean),p=P[$('prog').value],PS=p&&{core:new Set(p.core),de:new Set(p.de)},ct=rad('cat'),lab=rad('lab'),tut=rad('tut'),dep=$('dep').value,ecs=$('ec').value.trim(),ec=ecs===''?1e9:+ecs||0,dn=new Set(codes($('done').value)),so=view=='star'?'s':$('sort').value;
- const hn=($('hr').value.match(/\d+(\.\d+)?/g)||[]).map(Number),hlo=hn[0],hhi=hn[1]??hlo,hf=$('hrt').value=='t'?hours:cls;
+ const ha=+$('ha').value,hb=+$('hb').value,hx=+$('hb').max,hf=$('hrt').value=='t'?hours:cls;
  const nums=($('cr').value.match(/\d+(\.\d+)?/g)||[]).map(Number),lo=nums[0],hi=nums[1]??lo;
  const lt=$('ltp').value.toLowerCase().match(/\d+(?:\.\d+)?|[x*]/g)||[];const L=lt.length==1&&/^\d{3}$/.test(lt[0])?[...lt[0]]:lt;
  $('catnote').hidden=!!p||ct=='a';$('catnote').textContent='Choose your programme first. OC depends on which courses are core for you.';
@@ -118,7 +129,7 @@ function run(){
   if(so=='s')return stars.has(c.c);
   if(qc.length){if(!qc.includes(c.c))return false}else if(!ql.every(w=>(c.c+' '+c.n).toLowerCase().includes(w)))return false;
   if(lo!=null&&(c.k<lo||c.k>hi))return false;
-  if(hlo!=null){const v=hf(c);if(hn.length==1&&hf==hours?Math.abs(v-hlo)>.5:v<hlo||v>hhi)return false}
+  const hv=hf(c);if(hv<ha||hb<hx&&hv>hb)return false;
   if(L.length&&![c.l,c.t,c.p].every((v,i)=>L[i]==null||/[x*]/.test(L[i])||+L[i]==v))return false;
   if(lab!='a'&&(c.p>0)!=(lab=='y')||tut!='a'&&(c.t>0)!=(tut=='y'))return false;
   if(dep&&(D[c.c.slice(0,2)]||'Joint programmes')!=dep)return false;
@@ -152,21 +163,21 @@ function calc(){const pm=rad('mode')=='pred';$('l-gt').hidden=pm;$('l-av').hidde
  else if(r.req<=0)set('Average SGPA needed','0','You stay above the target whatever happens, as long as you pass.');
  else set('Average SGPA needed',f2(u),`Across ${+r.fr.toFixed(2)} credits in ${sm} semester${sm==1?'':'s'}, to reach ${f2(gt)} by ${+r.T.toFixed(2)} credits.`);
  $('wi').innerHTML=[6,6.5,7,7.5,8,8.5,9,9.5,10].map(s=>{const e=(r.base+s*r.fr)/r.T;return`<div class="wi ${e>=gt-1e-9?'hit':''}"><b>${s.toFixed(1)}</b><div class="bar"><i style="width:${e*10}%"></i></div><b>${f2(e)}</b></div>`}).join('')+`<p class="note">SGPA on the left, final CGPA on the right. Coloured rows reach your target.</p>`}
-const F=['q','cr','ltp','hr','hrt','av','prog','dep','ec','done','elig','preok','proj','gr','sort','g0','c0','gt','ns','cps',...W.map(w=>'w-'+w[0])];
+const F=['q','cr','ltp','hrt','ha','hb','av','prog','dep','ec','done','elig','preok','proj','gr','sort','g0','c0','gt','ns','cps',...W.map(w=>'w-'+w[0])];
 const state=()=>({f:Object.fromEntries(F.map(i=>[i,$(i).type=='checkbox'?$(i).checked:$(i).value])),r:{mode:rad('mode'),lab:rad('lab'),tut:rad('tut'),cat:rad('cat')},stars:[...stars],semv,tab:view});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state()))}catch{}try{window.claude?.hot?.snapshot(state)}catch{}};
-const load=s=>{if(!s?.f)return;for(const i of F)if(i in s.f)$(i).type=='checkbox'?$(i).checked=s.f[i]:$(i).value=s.f[i];for(const n in s.r||{}){const e=$(n+'-'+s.r[n]);if(e)e.checked=true}stars=new Set(s.stars||[]);semv=s.semv||[];tab(s.tab||'find')};
+const load=s=>{if(!s?.f)return;const old=(s.f.hr||'').match(/\d+(\.\d+)?/g);if(old&&!('ha'in s.f)){s.f.ha=Math.floor(old[0]);s.f.hb=Math.ceil(old[1]??old[0])}for(const i of F){if(i in s.f)$(i).type=='checkbox'?$(i).checked=s.f[i]:$(i).value=s.f[i];if(i=='hrt')hs()}hs();for(const n in s.r||{}){const e=$(n+'-'+s.r[n]);if(e)e.checked=true}stars=new Set(s.stars||[]);semv=s.semv||[];tab(s.tab||'find')};
 function tab(t){view=t;$('find').hidden=t=='cg';$('cg').hidden=t!='cg';$('find').classList.toggle('star-on',t=='star');$('sort').hidden=t=='star';for(const x of['find','star','cg'])$('t-'+x).setAttribute('aria-selected',x==t);if(C.length&&t!='cg')run()}
 for(const x of['find','star','cg'])$('t-'+x).onclick=()=>{shown=40;tab(x);scrollTo(0,0);save()};
 $('ft').onclick=()=>$('ft').setAttribute('aria-expanded',$('fl').classList.toggle('on'));
 $('f').onsubmit=e=>e.preventDefault();
-$('f').oninput=()=>{shown=40;readG();run();save()};$('sort').onchange=()=>{shown=40;run();save()};$('more').onclick=()=>{shown+=40;run()};
-$('reset').onclick=()=>{for(const i of['q','cr','ltp','hr','dep'])$(i).value='';for(const n of['lab','tut','cat'])$(n+'-a').checked=true;shown=40;run();save()};
+$('f').oninput=e=>{shown=40;hs(e.target.id);readG();run();save()};$('sort').onchange=()=>{shown=40;run();save()};$('more').onclick=()=>{shown+=40;run()};
+$('reset').onclick=()=>{for(const i of['q','cr','ltp','dep'])$(i).value='';$('ha').value=0;$('hb').value=$('hb').max;hs();for(const n of['lab','tut','cat'])$(n+'-a').checked=true;shown=40;run();save()};
 $('list').onclick=e=>{const o=e.target.closest('[data-o]'),s=e.target.closest('[data-s]');if(o){const k=o.dataset.o;open=open==k?null:k;run();document.querySelector(`[data-o="${k}"]`)?.focus({preventScroll:true})}if(s){const k=s.dataset.s;stars.has(k)?stars.delete(k):stars.add(k);run();save();document.querySelector(`[data-s="${k}"]`)?.focus({preventScroll:true})}};
 $('cg').oninput=e=>{const x=e.target;if(x.dataset.i){semv[x.dataset.i][x.dataset.k]=x.value.trim();calc()}else x.name=='mode'||['ns','cps','av'].includes(x.id)?sems():calc();save()};
 const boot=async h=>{const DN=[...new Set(Object.values(D)),'Joint programmes'].sort();$('dep').insertAdjacentHTML('beforeend',DN.map(x=>`<option>${x}</option>`).join(''));
  try{P=await(await fetch('programmes.json')).json();$('prog').insertAdjacentHTML('beforeend',Object.entries(P).map(([k,p])=>`<option value="${k}">${k} ${esc(p.n)}</option>`).join(''))}catch{}
- let s=h;if(!s?.f)try{s=JSON.parse(localStorage.getItem(KEY));if(!s){const o=JSON.parse(localStorage.getItem('iitd-cf1'));if(o?.f)s={f:Object.fromEntries(['g0','c0','gt','ns','cps','ec'].filter(k=>k in o.f).map(k=>[k,o.f[k]])),semv:o.semv,tab:o.tab}}}catch{}load(s);sems();
+ let s=h;if(!s?.f)try{s=JSON.parse(localStorage.getItem(KEY));if(!s){const o=JSON.parse(localStorage.getItem('iitd-cf1'));if(o?.f)s={f:Object.fromEntries(['g0','c0','gt','ns','cps','ec'].filter(k=>k in o.f).map(k=>[k,o.f[k]])),semv:o.semv,tab:o.tab}}}catch{}load(s);hs();sems();
  try{const r=await fetch('courses.json');C=await r.json();by=Object.fromEntries(C.map(c=>[c.c,c]));readG();run()}catch{$('count').textContent='Courses did not load. Reload the page to try again.'}};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 try{navigator.serviceWorker?.register('sw.js').catch(()=>{})}catch{}
