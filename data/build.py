@@ -1,6 +1,7 @@
 """Builds ../courses.json and ../programmes.json from the text files in this folder.
 
-Course line: number|title|LTP (blank = 3-0-0)|prerequisites|maths 0-3|overlapping codes
+Course line: number|title|LTP (blank = 3-0-0)|(unused)|maths 0-3|overlapping codes
+Prerequisites are in prerequisites.txt; "?" means IITD's site shows a blank or broken entry.
 """
 import re,json,collections,pathlib
 rows={};H=pathlib.Path(__file__).parent;ROOT=H.parent
@@ -12,6 +13,17 @@ for f in ('courses-a-h','courses-m-z'):
     c=p+a[0];assert re.fullmatch(r'[A-Z]{3}\d{4}',c) and c not in rows,ln
     l=a[2] or '300';l=l.split('-') if '-' in l else list(l);assert len(l)==3,ln
     rows[c]=dict(c=c,n=a[1],ltp=[float(x) for x in l],q=a[3],M=int(a[4]),o=a[5].split() if len(a)>5 else [])
+PRE={}
+for ln in (H/'prerequisites.txt').read_text(encoding='utf-8').splitlines():
+  if ln[0]=='#':continue
+  c,q,*x=ln.split('|');assert c in rows and c not in PRE,ln
+  PRE[c]=(q,x[0] if x else q)
+def unclear(q):
+  if re.search(r'[\d)] ',q):return True          # operator missing on the site
+  while re.search(r'\([^()]*\)',q):q=re.sub(r'\([^()]*\)','X',q)
+  return '&' in q and '/' in q                    # and/or mixed at one level
+for c,r in rows.items():
+  q,x=PRE.get(c,('',''));r['q']='' if q=='?' else q;r['x']='' if q=='?' else x;r['b']=q=='?'
 def tree(s):
   t=re.findall(r'[A-Z]{3}\d{3,4}|[()&/,]',s);par='(' in t;i=0
   def level(k):
@@ -31,7 +43,7 @@ def tree(s):
   return level(0) if t else None
 def dep(t,seen):
   if t is None:return 0
-  if isinstance(t,str):return 1+(dep(tree(rows[t]['q']),seen+(t,)) if t in rows and t not in seen else 0)
+  if isinstance(t,str):return 1+(dep(tree(rows[t]['x']),seen+(t,)) if t in rows and t not in seen else 0)
   return (min if t[0]=='/' else max)(dep(x,seen) for x in t[1:])
 av=collections.defaultdict(list);OPEN=r'(Special|Selected|Current|Advanced|Emerging) (Topics|Module)|Recent Advances|Current and Emerging'
 for r in rows.values():
@@ -40,10 +52,12 @@ for r in rows.values():
 num=lambda v:int(v) if v==int(v) else v
 out=[]
 for c in sorted(rows):
-  r=rows[c];l,t,p=r['ltp'];v=av[c[:2]] or [.4];T=tree(r['q'])
+  r=rows[c];l,t,p=r['ltp'];v=av[c[:2]] or [.4];T=tree(r['x'])
   x=dict(c=c,n=r['n'],l=num(l),t=num(t),p=num(p),k=num(l+t+p/2),m=round(sum(v)/len(v) if r['g'] else r['M']/3,2),d=dep(T,(c,)))
   if r['g']:x['g']=1
   if r['q']:x['q']=r['q'];x['e']=T
+  if r['b']:x['b']=1
+  if r['q'] and unclear(r['q']):x['u']=1
   o=[y for y in r['o'] if y not in r['q']]
   if o:x['o']=o
   out.append(x)
